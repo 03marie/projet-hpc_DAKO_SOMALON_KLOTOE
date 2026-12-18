@@ -1,0 +1,840 @@
+### 2026-12-14 22:10:58 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 100
+[seq] N=100  S=10100  attendu=10100  -> OK
+RESULT partie=A version=seq N=100 np=1 threads=1 temps=0.000001157 correct=1
+### 2026-12-14 22:10:58 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 100
+[seq] N=100  S=10100  attendu=10100  -> OK
+RESULT partie=A version=seq N=100 np=1 threads=1 temps=0.000001263 correct=1
+### 2026-12-14 22:10:58 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 100
+[seq] N=100  S=10100  attendu=10100  -> OK
+RESULT partie=A version=seq N=100 np=1 threads=1 temps=0.000001469 correct=1
+### 2026-12-14 22:10:58 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 100
+[seq] N=100  S=10100  attendu=10100  -> OK
+RESULT partie=A version=seq N=100 np=1 threads=1 temps=0.000001304 correct=1
+### 2026-12-14 22:10:58 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 100
+[seq] N=100  S=10100  attendu=10100  -> OK
+RESULT partie=A version=seq N=100 np=1 threads=1 temps=0.000001299 correct=1
+### 2026-12-14 22:10:58 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 100
+[seq] N=100  S=10100  attendu=10100  -> OK
+RESULT partie=A version=seq N=100 np=1 threads=1 temps=0.000001991 correct=1
+### 2026-12-14 22:10:58 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=1 hote=node1 taille_bloc=100 somme_partielle=10100
+[master] N=100 workers=1  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=2 threads=1 temps=0.002274049 correct=1
+### 2026-12-14 22:11:00 rep=1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=1 hote=node1 taille_bloc=100 somme_partielle=10100
+[master] N=100 workers=1  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=2 threads=1 temps=0.003147890 correct=1
+### 2026-12-14 22:11:01 rep=2 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=1 hote=node1 taille_bloc=100 somme_partielle=10100
+[master] N=100 workers=1  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=2 threads=1 temps=0.001622482 correct=1
+### 2026-12-14 22:11:03 rep=3 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=1 hote=node1 taille_bloc=100 somme_partielle=10100
+[master] N=100 workers=1  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=2 threads=1 temps=0.004078362 correct=1
+### 2026-12-14 22:11:04 rep=4 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=1 hote=node1 taille_bloc=100 somme_partielle=10100
+[master] N=100 workers=1  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=2 threads=1 temps=0.004101721 correct=1
+### 2026-12-14 22:11:06 rep=5 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=1 hote=node1 taille_bloc=100 somme_partielle=10100
+[master] N=100 workers=1  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=2 threads=1 temps=0.015323463 correct=1
+### 2026-12-14 22:11:08 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=1 hote=node1 taille_bloc=100 somme_partielle=10100
+[master] N=100 workers=1  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=2 threads=1 temps=0.002838825 correct=1
+### 2026-12-14 22:11:09 rep=1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[master] N=100 workers=1  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=2 threads=1 temps=0.002139201 correct=1
+[worker] rang=1 hote=node1 taille_bloc=100 somme_partielle=10100
+### 2026-12-14 22:11:11 rep=2 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=1 hote=node1 taille_bloc=100 somme_partielle=10100
+[master] N=100 workers=1  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=2 threads=1 temps=0.003346562 correct=1
+### 2026-12-14 22:11:13 rep=3 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[master] N=100 workers=1  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=2 threads=1 temps=0.001405673 correct=1
+[worker] rang=1 hote=node1 taille_bloc=100 somme_partielle=10100
+### 2026-12-14 22:11:14 rep=4 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[master] N=100 workers=1  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=2 threads=1 temps=0.001250024 correct=1
+[worker] rang=1 hote=node1 taille_bloc=100 somme_partielle=10100
+### 2026-12-14 22:11:15 rep=5 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=1 hote=node1 taille_bloc=100 somme_partielle=10100
+[master] N=100 workers=1  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=2 threads=1 temps=0.006589119 correct=1
+### 2026-12-14 22:11:17 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=1 hote=node1 taille_bloc=50 somme_partielle=2550
+[worker] rang=2 hote=node2 taille_bloc=50 somme_partielle=7550
+[master] N=100 workers=2  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=3 threads=1 temps=0.012836311 correct=1
+### 2026-12-14 22:11:18 rep=1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=2 hote=node2 taille_bloc=50 somme_partielle=7550
+[worker] rang=1 hote=node1 taille_bloc=50 somme_partielle=2550
+[master] N=100 workers=2  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=3 threads=1 temps=0.019551030 correct=1
+### 2026-12-14 22:11:20 rep=2 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=2 hote=node2 taille_bloc=50 somme_partielle=7550
+[worker] rang=1 hote=node1 taille_bloc=50 somme_partielle=2550
+[master] N=100 workers=2  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=3 threads=1 temps=0.006710594 correct=1
+### 2026-12-14 22:11:22 rep=3 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=1 hote=node1 taille_bloc=50 somme_partielle=2550
+[worker] rang=2 hote=node2 taille_bloc=50 somme_partielle=7550
+[master] N=100 workers=2  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=3 threads=1 temps=0.004858673 correct=1
+### 2026-12-14 22:11:24 rep=4 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=1 hote=node1 taille_bloc=50 somme_partielle=2550
+[worker] rang=2 hote=node2 taille_bloc=50 somme_partielle=7550
+[master] N=100 workers=2  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=3 threads=1 temps=0.035037882 correct=1
+### 2026-12-14 22:11:26 rep=5 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=2 hote=node2 taille_bloc=50 somme_partielle=7550
+[master] N=100 workers=2  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=3 threads=1 temps=0.014195087 correct=1
+[worker] rang=1 hote=node1 taille_bloc=50 somme_partielle=2550
+### 2026-12-14 22:11:28 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=1 hote=node1 taille_bloc=50 somme_partielle=2550
+[worker] rang=2 hote=node2 taille_bloc=50 somme_partielle=7550
+[master] N=100 workers=2  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=3 threads=1 temps=0.002417798 correct=1
+### 2026-12-14 22:11:30 rep=1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=2 hote=node2 taille_bloc=50 somme_partielle=7550
+[worker] rang=1 hote=node1 taille_bloc=50 somme_partielle=2550
+[master] N=100 workers=2  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=3 threads=1 temps=0.027985605 correct=1
+### 2026-12-14 22:11:32 rep=2 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=1 hote=node1 taille_bloc=50 somme_partielle=2550
+[worker] rang=2 hote=node2 taille_bloc=50 somme_partielle=7550
+[master] N=100 workers=2  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=3 threads=1 temps=0.002837102 correct=1
+### 2026-12-14 22:11:33 rep=3 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=1 hote=node1 taille_bloc=50 somme_partielle=2550
+[worker] rang=2 hote=node2 taille_bloc=50 somme_partielle=7550
+[master] N=100 workers=2  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=3 threads=1 temps=0.010970662 correct=1
+### 2026-12-14 22:11:36 rep=4 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=1 hote=node1 taille_bloc=50 somme_partielle=2550
+[worker] rang=2 hote=node2 taille_bloc=50 somme_partielle=7550
+[master] N=100 workers=2  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=3 threads=1 temps=0.005912262 correct=1
+### 2026-12-14 22:11:37 rep=5 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=2 hote=node2 taille_bloc=50 somme_partielle=7550
+[worker] rang=1 hote=node1 taille_bloc=50 somme_partielle=2550
+[master] N=100 workers=2  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=3 threads=1 temps=0.013519275 correct=1
+### 2026-12-14 22:11:39 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=5 threads=1 temps=0.005355141 correct=1
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+### 2026-12-14 22:11:41 rep=1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+RESULT partie=A version=master_worker N=100 np=5 threads=1 temps=0.009735419 correct=1
+### 2026-12-14 22:11:43 rep=2 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=5 threads=1 temps=0.006555918 correct=1
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+### 2026-12-14 22:11:45 rep=3 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=5 threads=1 temps=0.008117172 correct=1
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+### 2026-12-14 22:11:48 rep=4 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+RESULT partie=A version=master_worker N=100 np=5 threads=1 temps=0.021286821 correct=1
+### 2026-12-14 22:11:50 rep=5 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+RESULT partie=A version=master_worker N=100 np=5 threads=1 temps=0.014133204 correct=1
+### 2026-12-14 22:11:52 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=5 threads=1 temps=0.035261715 correct=1
+### 2026-12-14 22:11:54 rep=1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=5 threads=1 temps=0.028960810 correct=1
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+### 2026-12-14 22:11:56 rep=2 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=5 threads=1 temps=0.030805768 correct=1
+### 2026-12-14 22:11:59 rep=3 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=5 threads=1 temps=0.045976509 correct=1
+### 2026-12-14 22:12:01 rep=4 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+RESULT partie=A version=scatterv_reduce N=100 np=5 threads=1 temps=0.044697367 correct=1
+### 2026-12-14 22:12:03 rep=5 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=5 threads=1 temps=0.040135475 correct=1
+### 2026-12-14 22:12:05 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 10000
+[seq] N=10000  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=seq N=10000 np=1 threads=1 temps=0.000050080 correct=1
+### 2026-12-14 22:12:05 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 10000
+[seq] N=10000  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=seq N=10000 np=1 threads=1 temps=0.000047753 correct=1
+### 2026-12-14 22:12:06 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 10000
+[seq] N=10000  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=seq N=10000 np=1 threads=1 temps=0.000045121 correct=1
+### 2026-12-14 22:12:06 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 10000
+[seq] N=10000  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=seq N=10000 np=1 threads=1 temps=0.000025854 correct=1
+### 2026-12-14 22:12:06 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 10000
+[seq] N=10000  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=seq N=10000 np=1 threads=1 temps=0.000039338 correct=1
+### 2026-12-14 22:12:06 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 10000
+[seq] N=10000  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=seq N=10000 np=1 threads=1 temps=0.000034778 correct=1
+### 2026-12-14 22:12:06 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=1 hote=node1 taille_bloc=10000 somme_partielle=100010000
+[master] N=10000 workers=1  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=2 threads=1 temps=0.004964901 correct=1
+### 2026-12-14 22:12:07 rep=1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=1 hote=node1 taille_bloc=10000 somme_partielle=100010000
+[master] N=10000 workers=1  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=2 threads=1 temps=0.036572898 correct=1
+### 2026-12-14 22:12:09 rep=2 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=1 hote=node1 taille_bloc=10000 somme_partielle=100010000
+[master] N=10000 workers=1  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=2 threads=1 temps=0.007114149 correct=1
+### 2026-12-14 22:12:11 rep=3 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=1 hote=node1 taille_bloc=10000 somme_partielle=100010000
+[master] N=10000 workers=1  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=2 threads=1 temps=0.013795773 correct=1
+### 2026-12-14 22:12:12 rep=4 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[master] N=10000 workers=1  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=2 threads=1 temps=0.008668069 correct=1
+[worker] rang=1 hote=node1 taille_bloc=10000 somme_partielle=100010000
+### 2026-12-14 22:12:14 rep=5 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[master] N=10000 workers=1  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=2 threads=1 temps=0.010982520 correct=1
+[worker] rang=1 hote=node1 taille_bloc=10000 somme_partielle=100010000
+### 2026-12-14 22:12:16 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=1 hote=node1 taille_bloc=10000 somme_partielle=100010000
+[master] N=10000 workers=1  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=2 threads=1 temps=0.022699273 correct=1
+### 2026-12-14 22:12:17 rep=1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=1 hote=node1 taille_bloc=10000 somme_partielle=100010000
+[master] N=10000 workers=1  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=2 threads=1 temps=0.005273132 correct=1
+### 2026-12-14 22:12:19 rep=2 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[master] N=10000 workers=1  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=2 threads=1 temps=0.005722018 correct=1
+[worker] rang=1 hote=node1 taille_bloc=10000 somme_partielle=100010000
+### 2026-12-14 22:12:21 rep=3 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=1 hote=node1 taille_bloc=10000 somme_partielle=100010000
+[master] N=10000 workers=1  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=2 threads=1 temps=0.004747102 correct=1
+### 2026-12-14 22:12:22 rep=4 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=1 hote=node1 taille_bloc=10000 somme_partielle=100010000
+[master] N=10000 workers=1  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=2 threads=1 temps=0.006867007 correct=1
+### 2026-12-14 22:12:24 rep=5 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[master] N=10000 workers=1  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=2 threads=1 temps=0.004860011 correct=1
+[worker] rang=1 hote=node1 taille_bloc=10000 somme_partielle=100010000
+### 2026-12-14 22:12:25 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=1 hote=node1 taille_bloc=5000 somme_partielle=25005000
+[worker] rang=2 hote=node2 taille_bloc=5000 somme_partielle=75005000
+[master] N=10000 workers=2  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=3 threads=1 temps=0.012804781 correct=1
+### 2026-12-14 22:12:27 rep=1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=2 hote=node2 taille_bloc=5000 somme_partielle=75005000
+[worker] rang=1 hote=node1 taille_bloc=5000 somme_partielle=25005000
+[master] N=10000 workers=2  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=3 threads=1 temps=0.017270739 correct=1
+### 2026-12-14 22:12:29 rep=2 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=2 hote=node2 taille_bloc=5000 somme_partielle=75005000
+[worker] rang=1 hote=node1 taille_bloc=5000 somme_partielle=25005000
+[master] N=10000 workers=2  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=3 threads=1 temps=0.026234335 correct=1
+### 2026-12-14 22:12:31 rep=3 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=1 hote=node1 taille_bloc=5000 somme_partielle=25005000
+[worker] rang=2 hote=node2 taille_bloc=5000 somme_partielle=75005000
+[master] N=10000 workers=2  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=3 threads=1 temps=0.013277845 correct=1
+### 2026-12-14 22:12:32 rep=4 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=1 hote=node1 taille_bloc=5000 somme_partielle=25005000
+[worker] rang=2 hote=node2 taille_bloc=5000 somme_partielle=75005000
+[master] N=10000 workers=2  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=3 threads=1 temps=0.006878161 correct=1
+### 2026-12-14 22:12:34 rep=5 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=1 hote=node1 taille_bloc=5000 somme_partielle=25005000
+[worker] rang=2 hote=node2 taille_bloc=5000 somme_partielle=75005000
+[master] N=10000 workers=2  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=3 threads=1 temps=0.020858864 correct=1
+### 2026-12-14 22:12:36 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=1 hote=node1 taille_bloc=5000 somme_partielle=25005000
+[worker] rang=2 hote=node2 taille_bloc=5000 somme_partielle=75005000
+[master] N=10000 workers=2  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=3 threads=1 temps=0.004725632 correct=1
+### 2026-12-14 22:12:38 rep=1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=2 hote=node2 taille_bloc=5000 somme_partielle=75005000
+[master] N=10000 workers=2  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=3 threads=1 temps=0.014909331 correct=1
+[worker] rang=1 hote=node1 taille_bloc=5000 somme_partielle=25005000
+### 2026-12-14 22:12:40 rep=2 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=1 hote=node1 taille_bloc=5000 somme_partielle=25005000
+[worker] rang=2 hote=node2 taille_bloc=5000 somme_partielle=75005000
+[master] N=10000 workers=2  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=3 threads=1 temps=0.005591755 correct=1
+### 2026-12-14 22:12:41 rep=3 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=2 hote=node2 taille_bloc=5000 somme_partielle=75005000
+[worker] rang=1 hote=node1 taille_bloc=5000 somme_partielle=25005000
+[master] N=10000 workers=2  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=3 threads=1 temps=0.007361716 correct=1
+### 2026-12-14 22:12:43 rep=4 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=2 hote=node2 taille_bloc=5000 somme_partielle=75005000
+[worker] rang=1 hote=node1 taille_bloc=5000 somme_partielle=25005000
+[master] N=10000 workers=2  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=3 threads=1 temps=0.005209275 correct=1
+### 2026-12-14 22:12:45 rep=5 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=1 hote=node1 taille_bloc=5000 somme_partielle=25005000
+[worker] rang=2 hote=node2 taille_bloc=5000 somme_partielle=75005000
+[master] N=10000 workers=2  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=3 threads=1 temps=0.012143440 correct=1
+### 2026-12-14 22:12:47 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=3 hote=master taille_bloc=2500 somme_partielle=31252500
+[worker] rang=4 hote=node1 taille_bloc=2500 somme_partielle=43752500
+[worker] rang=2 hote=node2 taille_bloc=2500 somme_partielle=18752500
+[worker] rang=1 hote=node1 taille_bloc=2500 somme_partielle=6252500
+[master] N=10000 workers=4  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=5 threads=1 temps=0.052594320 correct=1
+### 2026-12-14 22:12:49 rep=1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=3 hote=master taille_bloc=2500 somme_partielle=31252500
+[worker] rang=1 hote=node1 taille_bloc=2500 somme_partielle=6252500
+[worker] rang=4 hote=node1 taille_bloc=2500 somme_partielle=43752500
+[master] N=10000 workers=4  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=5 threads=1 temps=0.012932204 correct=1
+[worker] rang=2 hote=node2 taille_bloc=2500 somme_partielle=18752500
+### 2026-12-14 22:12:51 rep=2 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=3 hote=master taille_bloc=2500 somme_partielle=31252500
+[worker] rang=4 hote=node1 taille_bloc=2500 somme_partielle=43752500
+[worker] rang=2 hote=node2 taille_bloc=2500 somme_partielle=18752500
+[worker] rang=1 hote=node1 taille_bloc=2500 somme_partielle=6252500
+[master] N=10000 workers=4  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=5 threads=1 temps=0.012642415 correct=1
+### 2026-12-14 22:12:53 rep=3 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=3 hote=master taille_bloc=2500 somme_partielle=31252500
+[worker] rang=2 hote=node2 taille_bloc=2500 somme_partielle=18752500
+[worker] rang=4 hote=node1 taille_bloc=2500 somme_partielle=43752500
+[worker] rang=1 hote=node1 taille_bloc=2500 somme_partielle=6252500
+[master] N=10000 workers=4  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=5 threads=1 temps=0.030505422 correct=1
+### 2026-12-14 22:12:55 rep=4 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=3 hote=master taille_bloc=2500 somme_partielle=31252500
+[worker] rang=1 hote=node1 taille_bloc=2500 somme_partielle=6252500
+[worker] rang=2 hote=node2 taille_bloc=2500 somme_partielle=18752500
+[worker] rang=4 hote=node1 taille_bloc=2500 somme_partielle=43752500
+[master] N=10000 workers=4  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=5 threads=1 temps=0.039118857 correct=1
+### 2026-12-14 22:12:57 rep=5 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10000
+[worker] rang=3 hote=master taille_bloc=2500 somme_partielle=31252500
+[worker] rang=2 hote=node2 taille_bloc=2500 somme_partielle=18752500
+[worker] rang=1 hote=node1 taille_bloc=2500 somme_partielle=6252500
+[worker] rang=4 hote=node1 taille_bloc=2500 somme_partielle=43752500
+[master] N=10000 workers=4  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=master_worker N=10000 np=5 threads=1 temps=0.022619116 correct=1
+### 2026-12-14 22:13:00 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=2 hote=node2 taille_bloc=2500 somme_partielle=18752500
+[worker] rang=4 hote=node1 taille_bloc=2500 somme_partielle=43752500
+[worker] rang=3 hote=master taille_bloc=2500 somme_partielle=31252500
+[master] N=10000 workers=4  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=5 threads=1 temps=0.029405226 correct=1
+[worker] rang=1 hote=node1 taille_bloc=2500 somme_partielle=6252500
+### 2026-12-14 22:13:02 rep=1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=3 hote=master taille_bloc=2500 somme_partielle=31252500
+[worker] rang=2 hote=node2 taille_bloc=2500 somme_partielle=18752500
+[worker] rang=4 hote=node1 taille_bloc=2500 somme_partielle=43752500
+[worker] rang=1 hote=node1 taille_bloc=2500 somme_partielle=6252500
+[master] N=10000 workers=4  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=5 threads=1 temps=0.075927817 correct=1
+### 2026-12-14 22:13:04 rep=2 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=2 hote=node2 taille_bloc=2500 somme_partielle=18752500
+[worker] rang=4 hote=node1 taille_bloc=2500 somme_partielle=43752500
+[worker] rang=3 hote=master taille_bloc=2500 somme_partielle=31252500
+[worker] rang=1 hote=node1 taille_bloc=2500 somme_partielle=6252500
+[master] N=10000 workers=4  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=5 threads=1 temps=0.045913658 correct=1
+### 2026-12-14 22:13:06 rep=3 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=2 hote=node2 taille_bloc=2500 somme_partielle=18752500
+[worker] rang=4 hote=node1 taille_bloc=2500 somme_partielle=43752500
+[worker] rang=3 hote=master taille_bloc=2500 somme_partielle=31252500
+[worker] rang=1 hote=node1 taille_bloc=2500 somme_partielle=6252500
+[master] N=10000 workers=4  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=5 threads=1 temps=0.047455126 correct=1
+### 2026-12-14 22:13:09 rep=4 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=3 hote=master taille_bloc=2500 somme_partielle=31252500
+[worker] rang=2 hote=node2 taille_bloc=2500 somme_partielle=18752500
+[master] N=10000 workers=4  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=5 threads=1 temps=0.037209585 correct=1
+[worker] rang=4 hote=node1 taille_bloc=2500 somme_partielle=43752500
+[worker] rang=1 hote=node1 taille_bloc=2500 somme_partielle=6252500
+### 2026-12-14 22:13:11 rep=5 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 10000
+[worker] rang=3 hote=master taille_bloc=2500 somme_partielle=31252500
+[worker] rang=1 hote=node1 taille_bloc=2500 somme_partielle=6252500
+[worker] rang=4 hote=node1 taille_bloc=2500 somme_partielle=43752500
+[worker] rang=2 hote=node2 taille_bloc=2500 somme_partielle=18752500
+[master] N=10000 workers=4  S=100010000  attendu=100010000  -> OK
+RESULT partie=A version=scatterv_reduce N=10000 np=5 threads=1 temps=0.052073643 correct=1
+### 2026-12-14 22:13:13 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 100000
+[seq] N=100000  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=seq N=100000 np=1 threads=1 temps=0.000295920 correct=1
+### 2026-12-14 22:13:13 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 100000
+[seq] N=100000  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=seq N=100000 np=1 threads=1 temps=0.000298070 correct=1
+### 2026-12-14 22:13:13 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 100000
+[seq] N=100000  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=seq N=100000 np=1 threads=1 temps=0.000454084 correct=1
+### 2026-12-14 22:13:13 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 100000
+[seq] N=100000  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=seq N=100000 np=1 threads=1 temps=0.000544617 correct=1
+### 2026-12-14 22:13:13 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 100000
+[seq] N=100000  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=seq N=100000 np=1 threads=1 temps=0.000401305 correct=1
+### 2026-12-14 22:13:14 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 100000
+[seq] N=100000  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=seq N=100000 np=1 threads=1 temps=0.000387967 correct=1
+### 2026-12-14 22:13:14 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[master] N=100000 workers=1  S=10000100000  attendu=10000100000  -> OK
+[worker] rang=1 hote=node1 taille_bloc=100000 somme_partielle=10000100000
+RESULT partie=A version=master_worker N=100000 np=2 threads=1 temps=0.037630215 correct=1
+### 2026-12-14 22:13:15 rep=1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[master] N=100000 workers=1  S=10000100000  attendu=10000100000  -> OK
+[worker] rang=1 hote=node1 taille_bloc=100000 somme_partielle=10000100000
+RESULT partie=A version=master_worker N=100000 np=2 threads=1 temps=0.055062921 correct=1
+### 2026-12-14 22:13:17 rep=2 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=1 hote=node1 taille_bloc=100000 somme_partielle=10000100000
+[master] N=100000 workers=1  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=2 threads=1 temps=0.048483228 correct=1
+### 2026-12-14 22:13:19 rep=3 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=1 hote=node1 taille_bloc=100000 somme_partielle=10000100000
+[master] N=100000 workers=1  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=2 threads=1 temps=0.043624220 correct=1
+### 2026-12-14 22:13:20 rep=4 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=1 hote=node1 taille_bloc=100000 somme_partielle=10000100000
+[master] N=100000 workers=1  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=2 threads=1 temps=0.054853085 correct=1
+### 2026-12-14 22:13:22 rep=5 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[master] N=100000 workers=1  S=10000100000  attendu=10000100000  -> OK
+[worker] rang=1 hote=node1 taille_bloc=100000 somme_partielle=10000100000
+RESULT partie=A version=master_worker N=100000 np=2 threads=1 temps=0.064752757 correct=1
+### 2026-12-14 22:13:24 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=1 hote=node1 taille_bloc=100000 somme_partielle=10000100000
+[master] N=100000 workers=1  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=2 threads=1 temps=0.025418489 correct=1
+### 2026-12-14 22:13:26 rep=1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=1 hote=node1 taille_bloc=100000 somme_partielle=10000100000
+[master] N=100000 workers=1  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=2 threads=1 temps=0.021700113 correct=1
+### 2026-12-14 22:13:27 rep=2 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=1 hote=node1 taille_bloc=100000 somme_partielle=10000100000
+[master] N=100000 workers=1  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=2 threads=1 temps=0.046685197 correct=1
+### 2026-12-14 22:13:29 rep=3 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[master] N=100000 workers=1  S=10000100000  attendu=10000100000  -> OK
+[worker] rang=1 hote=node1 taille_bloc=100000 somme_partielle=10000100000
+RESULT partie=A version=scatterv_reduce N=100000 np=2 threads=1 temps=0.057830767 correct=1
+### 2026-12-14 22:13:30 rep=4 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[master] N=100000 workers=1  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=2 threads=1 temps=0.032248547 correct=1
+[worker] rang=1 hote=node1 taille_bloc=100000 somme_partielle=10000100000
+### 2026-12-14 22:13:32 rep=5 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[master] N=100000 workers=1  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=2 threads=1 temps=0.049189930 correct=1
+[worker] rang=1 hote=node1 taille_bloc=100000 somme_partielle=10000100000
+### 2026-12-14 22:13:33 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=1 hote=node1 taille_bloc=50000 somme_partielle=2500050000
+[worker] rang=2 hote=node2 taille_bloc=50000 somme_partielle=7500050000
+[master] N=100000 workers=2  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=3 threads=1 temps=0.049131204 correct=1
+### 2026-12-14 22:13:35 rep=1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=1 hote=node1 taille_bloc=50000 somme_partielle=2500050000
+[worker] rang=2 hote=node2 taille_bloc=50000 somme_partielle=7500050000
+[master] N=100000 workers=2  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=3 threads=1 temps=0.077911103 correct=1
+### 2026-12-14 22:13:38 rep=2 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=1 hote=node1 taille_bloc=50000 somme_partielle=2500050000
+[worker] rang=2 hote=node2 taille_bloc=50000 somme_partielle=7500050000
+[master] N=100000 workers=2  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=3 threads=1 temps=0.040048770 correct=1
+### 2026-12-14 22:13:39 rep=3 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=1 hote=node1 taille_bloc=50000 somme_partielle=2500050000
+[worker] rang=2 hote=node2 taille_bloc=50000 somme_partielle=7500050000
+[master] N=100000 workers=2  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=3 threads=1 temps=0.104755025 correct=1
+### 2026-12-14 22:13:41 rep=4 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=1 hote=node1 taille_bloc=50000 somme_partielle=2500050000
+[worker] rang=2 hote=node2 taille_bloc=50000 somme_partielle=7500050000
+[master] N=100000 workers=2  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=3 threads=1 temps=0.048770289 correct=1
+### 2026-12-14 22:13:43 rep=5 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=1 hote=node1 taille_bloc=50000 somme_partielle=2500050000
+[worker] rang=2 hote=node2 taille_bloc=50000 somme_partielle=7500050000
+[master] N=100000 workers=2  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=3 threads=1 temps=0.043141525 correct=1
+### 2026-12-14 22:13:44 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=1 hote=node1 taille_bloc=50000 somme_partielle=2500050000
+[worker] rang=2 hote=node2 taille_bloc=50000 somme_partielle=7500050000
+[master] N=100000 workers=2  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=3 threads=1 temps=0.079381249 correct=1
+### 2026-12-14 22:13:46 rep=1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=1 hote=node1 taille_bloc=50000 somme_partielle=2500050000
+[worker] rang=2 hote=node2 taille_bloc=50000 somme_partielle=7500050000
+[master] N=100000 workers=2  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=3 threads=1 temps=0.492210320 correct=1
+### 2026-12-14 22:13:49 rep=2 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=1 hote=node1 taille_bloc=50000 somme_partielle=2500050000
+[worker] rang=2 hote=node2 taille_bloc=50000 somme_partielle=7500050000
+[master] N=100000 workers=2  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=3 threads=1 temps=0.135417665 correct=1
+### 2026-12-14 22:13:51 rep=3 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=1 hote=node1 taille_bloc=50000 somme_partielle=2500050000
+[worker] rang=2 hote=node2 taille_bloc=50000 somme_partielle=7500050000
+[master] N=100000 workers=2  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=3 threads=1 temps=0.200777857 correct=1
+### 2026-12-14 22:13:53 rep=4 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=2 hote=node2 taille_bloc=50000 somme_partielle=7500050000
+[worker] rang=1 hote=node1 taille_bloc=50000 somme_partielle=2500050000
+[master] N=100000 workers=2  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=3 threads=1 temps=0.217665831 correct=1
+### 2026-12-14 22:13:56 rep=5 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=1 hote=node1 taille_bloc=50000 somme_partielle=2500050000
+[worker] rang=2 hote=node2 taille_bloc=50000 somme_partielle=7500050000
+[master] N=100000 workers=2  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=3 threads=1 temps=0.057558216 correct=1
+### 2026-12-14 22:13:57 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=3 hote=master taille_bloc=25000 somme_partielle=3125025000
+[worker] rang=1 hote=node1 taille_bloc=25000 somme_partielle=625025000
+[worker] rang=2 hote=node2 taille_bloc=25000 somme_partielle=1875025000
+[master] N=100000 workers=4  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=5 threads=1 temps=0.467034464 correct=1
+[worker] rang=4 hote=node1 taille_bloc=25000 somme_partielle=4375025000
+### 2026-12-14 22:14:01 rep=1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=3 hote=master taille_bloc=25000 somme_partielle=3125025000
+[worker] rang=1 hote=node1 taille_bloc=25000 somme_partielle=625025000
+[worker] rang=4 hote=node1 taille_bloc=25000 somme_partielle=4375025000
+[worker] rang=2 hote=node2 taille_bloc=25000 somme_partielle=1875025000
+[master] N=100000 workers=4  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=5 threads=1 temps=0.196758022 correct=1
+### 2026-12-14 22:14:04 rep=2 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=3 hote=master taille_bloc=25000 somme_partielle=3125025000
+[worker] rang=1 hote=node1 taille_bloc=25000 somme_partielle=625025000
+[worker] rang=4 hote=node1 taille_bloc=25000 somme_partielle=4375025000
+[master] N=100000 workers=4  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=5 threads=1 temps=0.103808836 correct=1
+[worker] rang=2 hote=node2 taille_bloc=25000 somme_partielle=1875025000
+### 2026-12-14 22:14:08 rep=3 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=3 hote=master taille_bloc=25000 somme_partielle=3125025000
+[worker] rang=1 hote=node1 taille_bloc=25000 somme_partielle=625025000
+[worker] rang=2 hote=node2 taille_bloc=25000 somme_partielle=1875025000
+[master] N=100000 workers=4  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=5 threads=1 temps=0.109163594 correct=1
+[worker] rang=4 hote=node1 taille_bloc=25000 somme_partielle=4375025000
+### 2026-12-14 22:14:10 rep=4 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=3 hote=master taille_bloc=25000 somme_partielle=3125025000
+[worker] rang=1 hote=node1 taille_bloc=25000 somme_partielle=625025000
+[worker] rang=4 hote=node1 taille_bloc=25000 somme_partielle=4375025000
+[master] N=100000 workers=4  S=10000100000  attendu=10000100000  -> OK
+[worker] rang=2 hote=node2 taille_bloc=25000 somme_partielle=1875025000
+RESULT partie=A version=master_worker N=100000 np=5 threads=1 temps=0.091587391 correct=1
+### 2026-12-14 22:14:12 rep=5 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100000
+[worker] rang=3 hote=master taille_bloc=25000 somme_partielle=3125025000
+[worker] rang=1 hote=node1 taille_bloc=25000 somme_partielle=625025000
+[worker] rang=4 hote=node1 taille_bloc=25000 somme_partielle=4375025000
+[master] N=100000 workers=4  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=master_worker N=100000 np=5 threads=1 temps=0.179615072 correct=1
+[worker] rang=2 hote=node2 taille_bloc=25000 somme_partielle=1875025000
+### 2026-12-14 22:14:14 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=3 hote=master taille_bloc=25000 somme_partielle=3125025000
+[worker] rang=1 hote=node1 taille_bloc=25000 somme_partielle=625025000
+[worker] rang=4 hote=node1 taille_bloc=25000 somme_partielle=4375025000
+[master] N=100000 workers=4  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=5 threads=1 temps=0.060964627 correct=1
+[worker] rang=2 hote=node2 taille_bloc=25000 somme_partielle=1875025000
+### 2026-12-14 22:14:16 rep=1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=3 hote=master taille_bloc=25000 somme_partielle=3125025000
+[worker] rang=1 hote=node1 taille_bloc=25000 somme_partielle=625025000
+[worker] rang=4 hote=node1 taille_bloc=25000 somme_partielle=4375025000
+[worker] rang=2 hote=node2 taille_bloc=25000 somme_partielle=1875025000
+[master] N=100000 workers=4  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=5 threads=1 temps=0.190607310 correct=1
+### 2026-12-14 22:14:18 rep=2 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=3 hote=master taille_bloc=25000 somme_partielle=3125025000
+[worker] rang=1 hote=node1 taille_bloc=25000 somme_partielle=625025000
+[worker] rang=4 hote=node1 taille_bloc=25000 somme_partielle=4375025000
+[master] N=100000 workers=4  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=5 threads=1 temps=0.133696148 correct=1
+[worker] rang=2 hote=node2 taille_bloc=25000 somme_partielle=1875025000
+### 2026-12-14 22:14:21 rep=3 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=3 hote=master taille_bloc=25000 somme_partielle=3125025000
+[worker] rang=1 hote=node1 taille_bloc=25000 somme_partielle=625025000
+[worker] rang=4 hote=node1 taille_bloc=25000 somme_partielle=4375025000
+[worker] rang=2 hote=node2 taille_bloc=25000 somme_partielle=1875025000
+[master] N=100000 workers=4  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=5 threads=1 temps=0.057073798 correct=1
+### 2026-12-14 22:14:23 rep=4 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=3 hote=master taille_bloc=25000 somme_partielle=3125025000
+[worker] rang=1 hote=node1 taille_bloc=25000 somme_partielle=625025000
+[worker] rang=4 hote=node1 taille_bloc=25000 somme_partielle=4375025000
+[worker] rang=2 hote=node2 taille_bloc=25000 somme_partielle=1875025000
+[master] N=100000 workers=4  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=5 threads=1 temps=0.124405660 correct=1
+### 2026-12-14 22:14:25 rep=5 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100000
+[worker] rang=3 hote=master taille_bloc=25000 somme_partielle=3125025000
+[worker] rang=1 hote=node1 taille_bloc=25000 somme_partielle=625025000
+[worker] rang=4 hote=node1 taille_bloc=25000 somme_partielle=4375025000
+[worker] rang=2 hote=node2 taille_bloc=25000 somme_partielle=1875025000
+[master] N=100000 workers=4  S=10000100000  attendu=10000100000  -> OK
+RESULT partie=A version=scatterv_reduce N=100000 np=5 threads=1 temps=0.064317291 correct=1
+### 2026-12-14 22:14:27 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 1000000
+[seq] N=1000000  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=seq N=1000000 np=1 threads=1 temps=0.003252341 correct=1
+### 2026-12-14 22:14:27 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 1000000
+[seq] N=1000000  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=seq N=1000000 np=1 threads=1 temps=0.003179519 correct=1
+### 2026-12-14 22:14:28 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 1000000
+[seq] N=1000000  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=seq N=1000000 np=1 threads=1 temps=0.004424161 correct=1
+### 2026-12-14 22:14:28 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 1000000
+[seq] N=1000000  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=seq N=1000000 np=1 threads=1 temps=0.002950803 correct=1
+### 2026-12-14 22:14:28 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 1000000
+[seq] N=1000000  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=seq N=1000000 np=1 threads=1 temps=0.003511950 correct=1
+### 2026-12-14 22:14:28 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/ps_seq 1000000
+[seq] N=1000000  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=seq N=1000000 np=1 threads=1 temps=0.003343678 correct=1
+### 2026-12-14 22:14:28 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=1 hote=node1 taille_bloc=1000000 somme_partielle=1000001000000
+[master] N=1000000 workers=1  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=2 threads=1 temps=0.261083575 correct=1
+### 2026-12-14 22:14:30 rep=1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=1 hote=node1 taille_bloc=1000000 somme_partielle=1000001000000
+[master] N=1000000 workers=1  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=2 threads=1 temps=0.239922057 correct=1
+### 2026-12-14 22:14:32 rep=2 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[master] N=1000000 workers=1  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=2 threads=1 temps=0.271155192 correct=1
+[worker] rang=1 hote=node1 taille_bloc=1000000 somme_partielle=1000001000000
+### 2026-12-14 22:14:34 rep=3 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=1 hote=node1 taille_bloc=1000000 somme_partielle=1000001000000
+[master] N=1000000 workers=1  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=2 threads=1 temps=0.278366014 correct=1
+### 2026-12-14 22:14:36 rep=4 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=1 hote=node1 taille_bloc=1000000 somme_partielle=1000001000000
+[master] N=1000000 workers=1  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=2 threads=1 temps=0.251530008 correct=1
+### 2026-12-14 22:14:38 rep=5 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=1 hote=node1 taille_bloc=1000000 somme_partielle=1000001000000
+[master] N=1000000 workers=1  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=2 threads=1 temps=0.255705489 correct=1
+### 2026-12-14 22:14:40 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=1 hote=node1 taille_bloc=1000000 somme_partielle=1000001000000
+[master] N=1000000 workers=1  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=2 threads=1 temps=0.267434394 correct=1
+### 2026-12-14 22:14:42 rep=1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[master] N=1000000 workers=1  S=1000001000000  attendu=1000001000000  -> OK
+[worker] rang=1 hote=node1 taille_bloc=1000000 somme_partielle=1000001000000
+RESULT partie=A version=scatterv_reduce N=1000000 np=2 threads=1 temps=0.428430857 correct=1
+### 2026-12-14 22:14:44 rep=2 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[master] N=1000000 workers=1  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=2 threads=1 temps=0.285916205 correct=1
+[worker] rang=1 hote=node1 taille_bloc=1000000 somme_partielle=1000001000000
+### 2026-12-14 22:14:46 rep=3 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[master] N=1000000 workers=1  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=2 threads=1 temps=0.314427374 correct=1
+[worker] rang=1 hote=node1 taille_bloc=1000000 somme_partielle=1000001000000
+### 2026-12-14 22:14:48 rep=4 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[master] N=1000000 workers=1  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=2 threads=1 temps=0.272479037 correct=1
+[worker] rang=1 hote=node1 taille_bloc=1000000 somme_partielle=1000001000000
+### 2026-12-14 22:14:49 rep=5 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[master] N=1000000 workers=1  S=1000001000000  attendu=1000001000000  -> OK
+[worker] rang=1 hote=node1 taille_bloc=1000000 somme_partielle=1000001000000
+RESULT partie=A version=scatterv_reduce N=1000000 np=2 threads=1 temps=0.362408430 correct=1
+### 2026-12-14 22:14:51 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=1 hote=node1 taille_bloc=500000 somme_partielle=250000500000
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750000500000
+[master] N=1000000 workers=2  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=3 threads=1 temps=0.288052388 correct=1
+### 2026-12-14 22:14:53 rep=1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=1 hote=node1 taille_bloc=500000 somme_partielle=250000500000
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750000500000
+[master] N=1000000 workers=2  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=3 threads=1 temps=0.382378619 correct=1
+### 2026-12-14 22:14:55 rep=2 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=1 hote=node1 taille_bloc=500000 somme_partielle=250000500000
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750000500000
+[master] N=1000000 workers=2  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=3 threads=1 temps=0.215687839 correct=1
+### 2026-12-14 22:14:57 rep=3 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=1 hote=node1 taille_bloc=500000 somme_partielle=250000500000
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750000500000
+[master] N=1000000 workers=2  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=3 threads=1 temps=0.363176334 correct=1
+### 2026-12-14 22:15:00 rep=4 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=1 hote=node1 taille_bloc=500000 somme_partielle=250000500000
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750000500000
+[master] N=1000000 workers=2  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=3 threads=1 temps=0.378760304 correct=1
+### 2026-12-14 22:15:02 rep=5 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=1 hote=node1 taille_bloc=500000 somme_partielle=250000500000
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750000500000
+[master] N=1000000 workers=2  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=3 threads=1 temps=0.313053208 correct=1
+### 2026-12-14 22:15:04 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=1 hote=node1 taille_bloc=500000 somme_partielle=250000500000
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750000500000
+[master] N=1000000 workers=2  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=3 threads=1 temps=0.638279619 correct=1
+### 2026-12-14 22:15:07 rep=1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=1 hote=node1 taille_bloc=500000 somme_partielle=250000500000
+[master] N=1000000 workers=2  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=3 threads=1 temps=0.297471999 correct=1
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750000500000
+### 2026-12-14 22:15:09 rep=2 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=1 hote=node1 taille_bloc=500000 somme_partielle=250000500000
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750000500000
+[master] N=1000000 workers=2  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=3 threads=1 temps=0.263740325 correct=1
+### 2026-12-14 22:15:11 rep=3 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750000500000
+[worker] rang=1 hote=node1 taille_bloc=500000 somme_partielle=250000500000
+[master] N=1000000 workers=2  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=3 threads=1 temps=0.239949357 correct=1
+### 2026-12-14 22:15:13 rep=4 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=1 hote=node1 taille_bloc=500000 somme_partielle=250000500000
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750000500000
+[master] N=1000000 workers=2  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=3 threads=1 temps=0.241977870 correct=1
+### 2026-12-14 22:15:15 rep=5 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=1 hote=node1 taille_bloc=500000 somme_partielle=250000500000
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750000500000
+[master] N=1000000 workers=2  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=3 threads=1 temps=0.238613630 correct=1
+### 2026-12-14 22:15:17 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=3 hote=master taille_bloc=250000 somme_partielle=312500250000
+[worker] rang=1 hote=node1 taille_bloc=250000 somme_partielle=62500250000
+[worker] rang=4 hote=node1 taille_bloc=250000 somme_partielle=437500250000
+[worker] rang=2 hote=node2 taille_bloc=250000 somme_partielle=187500250000
+[master] N=1000000 workers=4  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=5 threads=1 temps=0.311553861 correct=1
+### 2026-12-14 22:15:19 rep=1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=3 hote=master taille_bloc=250000 somme_partielle=312500250000
+[worker] rang=1 hote=node1 taille_bloc=250000 somme_partielle=62500250000
+[worker] rang=2 hote=node2 taille_bloc=250000 somme_partielle=187500250000
+[worker] rang=4 hote=node1 taille_bloc=250000 somme_partielle=437500250000
+[master] N=1000000 workers=4  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=5 threads=1 temps=0.404373853 correct=1
+### 2026-12-14 22:15:22 rep=2 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=3 hote=master taille_bloc=250000 somme_partielle=312500250000
+[worker] rang=1 hote=node1 taille_bloc=250000 somme_partielle=62500250000
+[worker] rang=4 hote=node1 taille_bloc=250000 somme_partielle=437500250000
+[master] N=1000000 workers=4  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=5 threads=1 temps=0.404150231 correct=1
+[worker] rang=2 hote=node2 taille_bloc=250000 somme_partielle=187500250000
+### 2026-12-14 22:15:24 rep=3 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=3 hote=master taille_bloc=250000 somme_partielle=312500250000
+[worker] rang=1 hote=node1 taille_bloc=250000 somme_partielle=62500250000
+[worker] rang=4 hote=node1 taille_bloc=250000 somme_partielle=437500250000
+[master] N=1000000 workers=4  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=5 threads=1 temps=0.310522006 correct=1
+[worker] rang=2 hote=node2 taille_bloc=250000 somme_partielle=187500250000
+### 2026-12-14 22:15:27 rep=4 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=3 hote=master taille_bloc=250000 somme_partielle=312500250000
+[worker] rang=1 hote=node1 taille_bloc=250000 somme_partielle=62500250000
+[worker] rang=4 hote=node1 taille_bloc=250000 somme_partielle=437500250000
+[worker] rang=2 hote=node2 taille_bloc=250000 somme_partielle=187500250000
+[master] N=1000000 workers=4  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=5 threads=1 temps=0.234267356 correct=1
+### 2026-12-14 22:15:29 rep=5 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 1000000
+[worker] rang=3 hote=master taille_bloc=250000 somme_partielle=312500250000
+[worker] rang=1 hote=node1 taille_bloc=250000 somme_partielle=62500250000
+[master] N=1000000 workers=4  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=master_worker N=1000000 np=5 threads=1 temps=0.376116351 correct=1
+[worker] rang=2 hote=node2 taille_bloc=250000 somme_partielle=187500250000
+[worker] rang=4 hote=node1 taille_bloc=250000 somme_partielle=437500250000
+### 2026-12-14 22:15:32 CHAUFFE 1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=3 hote=master taille_bloc=250000 somme_partielle=312500250000
+[worker] rang=1 hote=node1 taille_bloc=250000 somme_partielle=62500250000
+[worker] rang=4 hote=node1 taille_bloc=250000 somme_partielle=437500250000
+[worker] rang=2 hote=node2 taille_bloc=250000 somme_partielle=187500250000
+[master] N=1000000 workers=4  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=5 threads=1 temps=0.361536342 correct=1
+### 2026-12-14 22:15:35 rep=1 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=3 hote=master taille_bloc=250000 somme_partielle=312500250000
+[worker] rang=1 hote=node1 taille_bloc=250000 somme_partielle=62500250000
+[worker] rang=2 hote=node2 taille_bloc=250000 somme_partielle=187500250000
+[worker] rang=4 hote=node1 taille_bloc=250000 somme_partielle=437500250000
+[master] N=1000000 workers=4  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=5 threads=1 temps=0.354438427 correct=1
+### 2026-12-14 22:15:37 rep=2 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=3 hote=master taille_bloc=250000 somme_partielle=312500250000
+[worker] rang=1 hote=node1 taille_bloc=250000 somme_partielle=62500250000
+[worker] rang=4 hote=node1 taille_bloc=250000 somme_partielle=437500250000
+[worker] rang=2 hote=node2 taille_bloc=250000 somme_partielle=187500250000
+[master] N=1000000 workers=4  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=5 threads=1 temps=0.438831181 correct=1
+### 2026-12-14 22:15:40 rep=3 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=3 hote=master taille_bloc=250000 somme_partielle=312500250000
+[worker] rang=2 hote=node2 taille_bloc=250000 somme_partielle=187500250000
+[master] N=1000000 workers=4  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=5 threads=1 temps=0.289728693 correct=1
+[worker] rang=4 hote=node1 taille_bloc=250000 somme_partielle=437500250000
+[worker] rang=1 hote=node1 taille_bloc=250000 somme_partielle=62500250000
+### 2026-12-14 22:15:42 rep=4 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=3 hote=master taille_bloc=250000 somme_partielle=312500250000
+[worker] rang=1 hote=node1 taille_bloc=250000 somme_partielle=62500250000
+[worker] rang=2 hote=node2 taille_bloc=250000 somme_partielle=187500250000
+[master] N=1000000 workers=4  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=5 threads=1 temps=0.273339521 correct=1
+[worker] rang=4 hote=node1 taille_bloc=250000 somme_partielle=437500250000
+### 2026-12-14 22:15:45 rep=5 OMP_NUM_THREADS=1 : mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000000
+[worker] rang=3 hote=master taille_bloc=250000 somme_partielle=312500250000
+[worker] rang=1 hote=node1 taille_bloc=250000 somme_partielle=62500250000
+[worker] rang=4 hote=node1 taille_bloc=250000 somme_partielle=437500250000
+[worker] rang=2 hote=node2 taille_bloc=250000 somme_partielle=187500250000
+[master] N=1000000 workers=4  S=1000001000000  attendu=1000001000000  -> OK
+RESULT partie=A version=scatterv_reduce N=1000000 np=5 threads=1 temps=0.575976979 correct=1

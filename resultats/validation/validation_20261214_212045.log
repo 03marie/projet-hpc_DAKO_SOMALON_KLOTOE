@@ -1,0 +1,203 @@
+
+=== Partie A — produit scalaire ===
+
+--- A séquentiel N=100
+$ OMP_NUM_THREADS=1 /cluster/projet-hpc/bin/ps_seq 100
+[seq] N=100  S=10100  attendu=10100  -> OK
+RESULT partie=A version=seq N=100 np=1 threads=1 temps=0.000001196 correct=1
+  ✔ A séquentiel N=100
+
+--- A Master/Worker N=100, 4 workers (25 éléments chacun)
+$ OMP_NUM_THREADS=1 mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 100
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+RESULT partie=A version=master_worker N=100 np=5 threads=1 temps=0.007788349 correct=1
+  ✔ A Master/Worker N=100, 4 workers (25 éléments chacun)
+
+--- A Master/Worker N=10, 3 workers (reste : blocs 4,3,3)
+$ OMP_NUM_THREADS=1 mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_master_worker 10
+[worker] rang=2 hote=node2 taille_bloc=3 somme_partielle=36
+[worker] rang=3 hote=master taille_bloc=3 somme_partielle=54
+[worker] rang=1 hote=node1 taille_bloc=4 somme_partielle=20
+[master] N=10 workers=3  S=110  attendu=110  -> OK
+RESULT partie=A version=master_worker N=10 np=4 threads=1 temps=0.004902176 correct=1
+  ✔ A Master/Worker N=10, 3 workers (reste : blocs 4,3,3)
+
+--- A Scatterv/Reduce N=100, 4 workers
+$ OMP_NUM_THREADS=1 mpirun -np 5 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 100
+[worker] rang=4 hote=node1 taille_bloc=25 somme_partielle=4400
+[worker] rang=2 hote=node2 taille_bloc=25 somme_partielle=1900
+[worker] rang=3 hote=master taille_bloc=25 somme_partielle=3150
+[master] N=100 workers=4  S=10100  attendu=10100  -> OK
+RESULT partie=A version=scatterv_reduce N=100 np=5 threads=1 temps=0.038753641 correct=1
+[worker] rang=1 hote=node1 taille_bloc=25 somme_partielle=650
+  ✔ A Scatterv/Reduce N=100, 4 workers
+
+--- A Scatterv/Reduce N=1000001, 2 workers (64 bits)
+$ OMP_NUM_THREADS=1 mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/ps_scatterv_reduce 1000001
+[worker] rang=1 hote=node1 taille_bloc=500001 somme_partielle=250001500002
+[worker] rang=2 hote=node2 taille_bloc=500000 somme_partielle=750001500000
+[master] N=1000001 workers=2  S=1000003000002  attendu=1000003000002  -> OK
+RESULT partie=A version=scatterv_reduce N=1000001 np=3 threads=1 temps=0.133360362 correct=1
+  ✔ A Scatterv/Reduce N=1000001, 2 workers (64 bits)
+
+=== Partie B — produit matriciel ===
+
+--- B séquentiel N=4
+$ OMP_NUM_THREADS=1 /cluster/projet-hpc/bin/matrice_seq 4 complet
+A =
+   -1.0000   -0.2500    0.5000    1.2500
+    0.7500    1.5000   -0.5000    0.2500
+   -0.2500    0.5000    1.2500   -0.7500
+    1.5000   -0.5000    0.2500    1.0000
+B =
+    0.0000    0.2500    0.5000    0.7500
+    0.6250    0.8750    1.1250    1.3750
+    1.2500    1.5000    0.1250    0.3750
+    0.2500    0.5000    0.7500    1.0000
+C =
+    0.7812    0.9062    0.2188    0.3438
+    0.3750    0.8750    2.1875    2.6875
+    1.6875    1.8750    0.0312    0.2188
+    0.2500    0.8125    0.9688    1.5312
+[seq] N=4  temps=0.000022 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=4 np=1 threads=1 temps=0.000021806 correct=1
+  ✔ B séquentiel N=4
+
+--- B OpenMP N=4, 2 threads
+$ OMP_NUM_THREADS=2 /cluster/projet-hpc/bin/matrice_omp 4 complet
+C =
+    0.7812    0.9062    0.2188    0.3438
+    0.3750    0.8750    2.1875    2.6875
+    1.6875    1.8750    0.0312    0.2188
+    0.2500    0.8125    0.9688    1.5312
+[omp] N=4 threads=2  temps=0.000098 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=4 np=1 threads=2 temps=0.000098202 correct=1
+  ✔ B OpenMP N=4, 2 threads
+
+--- B MPI N=4, 2 processus
+$ OMP_NUM_THREADS=1 mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 4 complet
+  rang 0/2 sur master : 2 lignes, 1 thread(s)
+  rang 1/2 sur node1 : 2 lignes, 1 thread(s)
+C =
+    0.7812    0.9062    0.2188    0.3438
+    0.3750    0.8750    2.1875    2.6875
+    1.6875    1.8750    0.0312    0.2188
+    0.2500    0.8125    0.9688    1.5312
+[mpi] N=4 np=2 threads=1  temps=0.001485 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=4 np=2 threads=1 temps=0.001485297 correct=1
+  ✔ B MPI N=4, 2 processus
+
+--- B MPI N=4, 3 processus (lignes inégales)
+$ OMP_NUM_THREADS=1 mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 4 complet
+  rang 0/3 sur master : 2 lignes, 1 thread(s)
+  rang 1/3 sur node1 : 1 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 1 lignes, 1 thread(s)
+C =
+    0.7812    0.9062    0.2188    0.3438
+    0.3750    0.8750    2.1875    2.6875
+    1.6875    1.8750    0.0312    0.2188
+    0.2500    0.8125    0.9688    1.5312
+[mpi] N=4 np=3 threads=1  temps=0.004518 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=4 np=3 threads=1 temps=0.004518365 correct=1
+  ✔ B MPI N=4, 3 processus (lignes inégales)
+
+--- B hybride N=4, 2 processus x 2 threads
+$ OMP_NUM_THREADS=2 mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 4 complet
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/2 sur master : 2 lignes, 2 thread(s)
+  rang 1/2 sur node1 : 2 lignes, 2 thread(s)
+C =
+    0.7812    0.9062    0.2188    0.3438
+    0.3750    0.8750    2.1875    2.6875
+    1.6875    1.8750    0.0312    0.2188
+    0.2500    0.8125    0.9688    1.5312
+[hybride] N=4 np=2 threads=2  temps=0.002064 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=4 np=2 threads=2 temps=0.002064333 correct=1
+  ✔ B hybride N=4, 2 processus x 2 threads
+
+--- B OpenMP N=128 vérification complète
+$ OMP_NUM_THREADS=2 /cluster/projet-hpc/bin/matrice_omp 128 complet
+[omp] N=128 threads=2  temps=0.010706 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=2 temps=0.010705787 correct=1
+  ✔ B OpenMP N=128 vérification complète
+
+--- B hybride N=128 vérification complète
+$ OMP_NUM_THREADS=2 mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128 complet
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/2 sur master : 64 lignes, 2 thread(s)
+  rang 1/2 sur node1 : 64 lignes, 2 thread(s)
+[hybride] N=128 np=2 threads=2  temps=0.015554 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=2 threads=2 temps=0.015553666 correct=1
+  ✔ B hybride N=128 vérification complète
+
+=== Partie C — OpenMP ===
+
+--- C1 carrés N=100000 (seq/static/dynamic)
+$ OMP_NUM_THREADS=2 /cluster/projet-hpc/bin/c1_carres 100000 tous 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=seq N=100000 np=1 threads=1 temps=0.000250028 correct=1
+RESULT partie=C1 version=static N=100000 np=1 threads=2 temps=0.000254435 correct=1
+RESULT partie=C1 version=dynamic_c1 N=100000 np=1 threads=2 temps=0.006286195 correct=1
+  ✔ C1 carrés N=100000 (seq/static/dynamic)
+
+--- C2 seq N=100000
+$ OMP_NUM_THREADS=2 /cluster/projet-hpc/bin/c2_somme 100000 seq
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=seq N=100000 np=1 threads=1 temps=0.000232675 correct=1
+  ✔ C2 seq N=100000
+
+--- C2 critical N=100000
+$ OMP_NUM_THREADS=2 /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=2 temps=0.010029342 correct=1
+  ✔ C2 critical N=100000
+
+--- C2 atomic N=100000
+$ OMP_NUM_THREADS=2 /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=2 temps=0.003485611 correct=1
+  ✔ C2 atomic N=100000
+
+--- C2 reduction N=100000
+$ OMP_NUM_THREADS=2 /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=2 temps=0.000329662 correct=1
+  ✔ C2 reduction N=100000
+
+=== Partie C — démonstrations (résultat FAUX attendu) ===
+
+--- démonstration nosync (4 threads)
+[c2] N=20000000  threads=4  somme attendue=66989248822
+[nosync] 5 essais avec accumulateur partagé non protégé :
+   essai 1 : 50231933133  (écart -16757315689)  FAUX
+   essai 2 : 33494996163  (écart -33494252659)  FAUX
+   essai 3 : 50251568348  (écart -16737680474)  FAUX
+   essai 4 : 33494996163  (écart -33494252659)  FAUX
+   essai 5 : 16757315689  (écart -50231933133)  FAUX
+[nosync] 5/5 essais faux
+
+--- démonstration private (4 threads)
+[c2] N=20000000  threads=4  somme attendue=66989248822
+[private] valeur de total après la région = 0 (attendu 66989248822)
+   copie locale du thread 0 : 16745141849
+   copie locale du thread 1 : 16757315689
+   copie locale du thread 2 : 16737680474
+   copie locale du thread 3 : 16749110810
+   somme des copies locales = 66989248822 -> les partielles sont justes mais jamais combinées
+
+--- démonstration firstprivate (4 threads)
+[c2] N=20000000  threads=4  somme attendue=66989248822
+[firstprivate] valeur de total après la région = 0 (attendu 66989248822)
+   copie locale du thread 0 : 16745141849
+   copie locale du thread 1 : 16757315689
+   copie locale du thread 2 : 16737680474
+   copie locale du thread 3 : 16749110810
+   somme des copies locales = 66989248822 -> les partielles sont justes mais jamais combinées
+
+=== Bilan de validation ===
+  17 cas corrects, 0 cas en erreur — journal : /cluster/projet-hpc/resultats/validation/validation_20261214_212045.log
+  ✔ Toutes les versions sont correctes. Étape suivante : mesures (03/04/05 ou slurm/soumettre_tout.sh)

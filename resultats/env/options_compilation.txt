@@ -1,0 +1,3 @@
+OPT=-O2
+CC=gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+MPICC=gcc -I/usr/lib/x86_64-linux-gnu/openmpi/include -I/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi -L/usr/lib/x86_64-linux-gnu/openmpi/lib -lmpi 

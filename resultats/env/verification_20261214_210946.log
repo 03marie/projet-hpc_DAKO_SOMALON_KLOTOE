@@ -1,0 +1,114 @@
+[1mVérification de l'environnement — 2026-12-14 21:09:46[0m
+Projet : /cluster/projet-hpc
+Master attendu : master | Nœuds de calcul : node1 node2
+
+[1m[34m=== 1. Contexte local ===[0m
+  [32m[ OK ][0m script lancé sur le master (master)
+  [32m[ OK ][0m utilisateur non root : kali (uid 1000)
+  [32m[ OK ][0m projet situé dans le partage NFS (/cluster)
+  [32m[ OK ][0m dossier du projet accessible en écriture
+  [34mi[0m CPU : Intel(R) Core(TM) i7-7600U CPU @ 2.80GHz | cœurs : 1 | RAM : 1,9Gi
+
+[1m[34m=== 2. Résolution des noms ===[0m
+  [32m[ OK ][0m master → 192.168.1.10
+  [32m[ OK ][0m node1 → 192.168.1.11
+  [32m[ OK ][0m node2 → 192.168.1.12
+
+[1m[34m=== 3. Outils de compilation (master) ===[0m
+  [32m[ OK ][0m gcc : /usr/bin/gcc
+  [32m[ OK ][0m make : /usr/bin/make
+  [32m[ OK ][0m mpicc : /usr/bin/mpicc
+  [32m[ OK ][0m mpirun : /usr/bin/mpirun
+  [34mi[0m gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+  [34mi[0m mpirun (Open MPI) 4.1.6
+  [32m[ OK ][0m OpenMP fonctionne (gcc -fopenmp, 2 threads obtenus)
+  [32m[ OK ][0m mpicc utilise gcc
+  [32m[ OK ][0m python3 : Python 3.12.3
+  [32m[ OK ][0m matplotlib disponible (courbes)
+
+[1m[34m=== 4. SSH sans mot de passe ===[0m
+  [32m[ OK ][0m master → node1
+  [32m[ OK ][0m master → node2
+  [32m[ OK ][0m master → master (nécessaire si le master figure dans le hostfile)
+  [33m[AVERT][0m node1 → master sans mot de passe impossible
+         → non bloquant (MPI est lancé depuis le master) ; l'option plm_rsh_no_tree_spawn de config.sh évite les ssh nœud→nœud
+  [33m[AVERT][0m node2 → master sans mot de passe impossible
+         → non bloquant (MPI est lancé depuis le master) ; l'option plm_rsh_no_tree_spawn de config.sh évite les ssh nœud→nœud
+
+[1m[34m=== 5. Cohérence des nœuds ===[0m
+  [34mi[0m référence (master) : x86_64 | Ubuntu 24.04.5 LTS | mpirun (Open MPI) 4.1.6
+  [32m[ OK ][0m node1 : architecture x86_64
+  [32m[ OK ][0m node1 : même OS
+  [32m[ OK ][0m node1 : même version OpenMPI
+  [32m[ OK ][0m node1 : même UID (1000)
+  [32m[ OK ][0m node1 : libgomp (runtime OpenMP) présente
+  [32m[ OK ][0m node1 : horloge synchronisée (écart 0s)
+  [34mi[0m node1 : 1 cœur(s)
+  [32m[ OK ][0m node2 : architecture x86_64
+  [32m[ OK ][0m node2 : même OS
+  [32m[ OK ][0m node2 : même version OpenMPI
+  [32m[ OK ][0m node2 : même UID (1000)
+  [32m[ OK ][0m node2 : libgomp (runtime OpenMP) présente
+  [32m[ OK ][0m node2 : horloge synchronisée (écart 0s)
+  [34mi[0m node2 : 1 cœur(s)
+
+[1m[34m=== 6. Stockage partagé NFS (/cluster) ===[0m
+  [32m[ OK ][0m /cluster existe sur le master (répertoire exporté)
+  [32m[ OK ][0m export NFS actif : /cluster *
+  [32m[ OK ][0m node1 : voit le projet et le fichier test (NFS OK)
+  [32m[ OK ][0m node1 : écriture possible dans le projet
+  [32m[ OK ][0m node2 : voit le projet et le fichier test (NFS OK)
+  [32m[ OK ][0m node2 : écriture possible dans le projet
+
+[1m[34m=== 7. Munge (authentification SLURM) ===[0m
+  [32m[ OK ][0m munge actif sur master
+  [32m[ OK ][0m munge -n | unmunge (local) OK
+  [32m[ OK ][0m munge actif sur node1
+  [32m[ OK ][0m jeton du master décodé par node1 (clé munge identique)
+  [32m[ OK ][0m munge actif sur node2
+  [32m[ OK ][0m jeton du master décodé par node2 (clé munge identique)
+
+[1m[34m=== 8. SLURM ===[0m
+  [32m[ OK ][0m commandes SLURM présentes (slurm-wlm 23.11.4)
+  [32m[ OK ][0m slurmctld actif sur master
+  [32m[ OK ][0m slurmd actif sur node1
+  [32m[ OK ][0m slurmd actif sur node2
+  [32m[ OK ][0m contrôleur joignable (scontrol ping)
+  [32m[ OK ][0m nœud master : idle (1 CPU déclarés)
+  [32m[ OK ][0m nœud node1 : idle (1 CPU déclarés)
+  [32m[ OK ][0m nœud node2 : idle (1 CPU déclarés)
+  [32m[ OK ][0m node1 : CPUs=1 déclarés ≤ 1 réels
+  [32m[ OK ][0m node2 : CPUs=1 déclarés ≤ 1 réels
+  [32m[ OK ][0m node1 : /etc/slurm/slurm.conf identique au master
+  [32m[ OK ][0m node2 : /etc/slurm/slurm.conf identique au master
+  [32m[ OK ][0m partition : debug* up
+
+[1m[34m=== 9. Réseau et pare-feu ===[0m
+  [32m[ OK ][0m l'IP du master (192.168.1.10) est portée par l'interface enp0s3
+  [32m[ OK ][0m master : ufw inactif
+  [32m[ OK ][0m node1 : ufw inactif
+  [32m[ OK ][0m node2 : ufw inactif
+
+[1m[34m=== 10. Hostfile OpenMPI (/cluster/projet-hpc/hosts) ===[0m
+  [32m[ OK ][0m hostfile : master slots=1 (≤ 1 cœurs)
+  [32m[ OK ][0m hostfile : node1 slots=1 (≤ 1 cœurs)
+  [32m[ OK ][0m hostfile : node2 slots=1 (≤ 1 cœurs)
+  [34mi[0m slots totaux (exécution directe) : 3
+
+[1m[34m=== 11. Tests fonctionnels ===[0m
+  [32m[ OK ][0m hello_mpi compilé dans bin/
+  [32m[ OK ][0m MPI local : 2 processus sur master
+  [32m[ OK ][0m MPI_THREAD_FUNNELED disponible (requis pour la version hybride)
+  [34mi[0m commande : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --hostfile /cluster/projet-hpc/hosts -x OMP_NUM_THREADS bin/hello_mpi
+  [32m[ OK ][0m MPI multi-nœuds : 3 machines différentes répondent (master node1 node2 )
+  [32m[ OK ][0m srun -N 3 hostname : master node1 node2 
+  [34mi[0m soumission d'un job sbatch MPI de test (attente de la fin)…
+  [32m[ OK ][0m job sbatch MPI : 3 processus (      1 master       1 node1       1 node2 )
+
+[1m[34m=== Bilan ===[0m
+  [32m68 OK[0m | [33m2 avertissement(s)[0m | [31m0 échec(s)[0m
+  [33mÀ examiner :[0m
+    - node1 → master sans mot de passe impossible
+    - node2 → master sans mot de passe impossible
+  Rapport enregistré : /cluster/projet-hpc/resultats/env/verification_20261214_210946.log
+  [32m[1mEnvironnement prêt. Étape suivante : ./scripts/01_compiler.sh[0m

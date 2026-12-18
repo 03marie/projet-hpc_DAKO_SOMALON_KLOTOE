@@ -1,0 +1,1060 @@
+### 2026-12-14 21:24:15 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 128
+[seq] N=128  temps=0.007094 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=128 np=1 threads=1 temps=0.007094025 correct=1
+### 2026-12-14 21:24:15 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 128
+[seq] N=128  temps=0.008201 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=128 np=1 threads=1 temps=0.008201441 correct=1
+### 2026-12-14 21:24:15 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 128
+[seq] N=128  temps=0.005827 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=128 np=1 threads=1 temps=0.005827350 correct=1
+### 2026-12-14 21:24:15 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 128
+[seq] N=128  temps=0.011805 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=128 np=1 threads=1 temps=0.011805183 correct=1
+### 2026-12-14 21:24:15 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 128
+[seq] N=128  temps=0.010128 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=128 np=1 threads=1 temps=0.010128206 correct=1
+### 2026-12-14 21:24:15 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=1  temps=0.010975 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=1 temps=0.010975385 correct=1
+### 2026-12-14 21:24:15 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=1  temps=0.010210 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=1 temps=0.010209967 correct=1
+### 2026-12-14 21:24:15 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=1  temps=0.006114 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=1 temps=0.006113971 correct=1
+### 2026-12-14 21:24:16 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=1  temps=0.007821 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=1 temps=0.007820787 correct=1
+### 2026-12-14 21:24:16 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=1  temps=0.006061 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=1 temps=0.006061029 correct=1
+### 2026-12-14 21:24:16 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=2  temps=0.006685 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=2 temps=0.006685189 correct=1
+### 2026-12-14 21:24:16 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=2  temps=0.006191 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=2 temps=0.006190607 correct=1
+### 2026-12-14 21:24:16 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=2  temps=0.006839 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=2 temps=0.006838716 correct=1
+### 2026-12-14 21:24:16 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=2  temps=0.006795 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=2 temps=0.006795073 correct=1
+### 2026-12-14 21:24:16 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=2  temps=0.006406 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=2 temps=0.006405555 correct=1
+### 2026-12-14 21:24:16 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=4  temps=0.006420 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=4 temps=0.006419657 correct=1
+### 2026-12-14 21:24:16 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=4  temps=0.006166 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=4 temps=0.006166430 correct=1
+### 2026-12-14 21:24:16 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=4  temps=0.006248 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=4 temps=0.006247645 correct=1
+### 2026-12-14 21:24:16 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=4  temps=0.008112 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=4 temps=0.008112132 correct=1
+### 2026-12-14 21:24:16 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 128
+[omp] N=128 threads=4  temps=0.011380 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=128 np=1 threads=4 temps=0.011380473 correct=1
+### 2026-12-14 21:24:16 rep=1 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 0/1 sur master : 128 lignes, 1 thread(s)
+[mpi] N=128 np=1 threads=1  temps=0.004993 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=1 threads=1 temps=0.004993048 correct=1
+### 2026-12-14 21:24:17 rep=2 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 0/1 sur master : 128 lignes, 1 thread(s)
+[mpi] N=128 np=1 threads=1  temps=0.022212 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=1 threads=1 temps=0.022211567 correct=1
+### 2026-12-14 21:24:19 rep=3 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 0/1 sur master : 128 lignes, 1 thread(s)
+[mpi] N=128 np=1 threads=1  temps=0.004605 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=1 threads=1 temps=0.004604820 correct=1
+### 2026-12-14 21:24:21 rep=4 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 0/1 sur master : 128 lignes, 1 thread(s)
+[mpi] N=128 np=1 threads=1  temps=0.005427 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=1 threads=1 temps=0.005427463 correct=1
+### 2026-12-14 21:24:22 rep=5 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 0/1 sur master : 128 lignes, 1 thread(s)
+[mpi] N=128 np=1 threads=1  temps=0.005323 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=1 threads=1 temps=0.005323412 correct=1
+### 2026-12-14 21:24:23 rep=1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 1/2 sur node1 : 64 lignes, 1 thread(s)
+  rang 0/2 sur master : 64 lignes, 1 thread(s)
+[mpi] N=128 np=2 threads=1  temps=0.021189 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=2 threads=1 temps=0.021189426 correct=1
+### 2026-12-14 21:24:25 rep=2 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 1/2 sur node1 : 64 lignes, 1 thread(s)
+  rang 0/2 sur master : 64 lignes, 1 thread(s)
+[mpi] N=128 np=2 threads=1  temps=0.018579 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=2 threads=1 temps=0.018579148 correct=1
+### 2026-12-14 21:24:26 rep=3 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 0/2 sur master : 64 lignes, 1 thread(s)
+  rang 1/2 sur node1 : 64 lignes, 1 thread(s)
+[mpi] N=128 np=2 threads=1  temps=0.037228 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=2 threads=1 temps=0.037228167 correct=1
+### 2026-12-14 21:24:28 rep=4 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 1/2 sur node1 : 64 lignes, 1 thread(s)
+  rang 0/2 sur master : 64 lignes, 1 thread(s)
+[mpi] N=128 np=2 threads=1  temps=0.041049 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=2 threads=1 temps=0.041049031 correct=1
+### 2026-12-14 21:24:29 rep=5 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 1/2 sur node1 : 64 lignes, 1 thread(s)
+  rang 0/2 sur master : 64 lignes, 1 thread(s)
+[mpi] N=128 np=2 threads=1  temps=0.023186 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=2 threads=1 temps=0.023186140 correct=1
+### 2026-12-14 21:24:30 rep=1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 1/3 sur node1 : 43 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 42 lignes, 1 thread(s)
+  rang 0/3 sur master : 43 lignes, 1 thread(s)
+[mpi] N=128 np=3 threads=1  temps=0.044171 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=3 threads=1 temps=0.044171391 correct=1
+### 2026-12-14 21:24:32 rep=2 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 1/3 sur node1 : 43 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 42 lignes, 1 thread(s)
+  rang 0/3 sur master : 43 lignes, 1 thread(s)
+[mpi] N=128 np=3 threads=1  temps=0.042863 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=3 threads=1 temps=0.042863002 correct=1
+### 2026-12-14 21:24:33 rep=3 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 1/3 sur node1 : 43 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 42 lignes, 1 thread(s)
+  rang 0/3 sur master : 43 lignes, 1 thread(s)
+[mpi] N=128 np=3 threads=1  temps=0.058271 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=3 threads=1 temps=0.058270688 correct=1
+### 2026-12-14 21:24:36 rep=4 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 1/3 sur node1 : 43 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 42 lignes, 1 thread(s)
+  rang 0/3 sur master : 43 lignes, 1 thread(s)
+[mpi] N=128 np=3 threads=1  temps=0.071265 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=3 threads=1 temps=0.071264891 correct=1
+### 2026-12-14 21:24:38 rep=5 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 1/3 sur node1 : 43 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 42 lignes, 1 thread(s)
+  rang 0/3 sur master : 43 lignes, 1 thread(s)
+[mpi] N=128 np=3 threads=1  temps=0.048251 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=3 threads=1 temps=0.048251216 correct=1
+### 2026-12-14 21:24:39 rep=1 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 2/4 sur node2 : 32 lignes, 1 thread(s)
+  rang 3/4 sur master : 32 lignes, 1 thread(s)
+  rang 0/4 sur master : 32 lignes, 1 thread(s)
+[mpi] N=128 np=4 threads=1  temps=0.019677 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=4 threads=1 temps=0.019677396 correct=1
+  rang 1/4 sur node1 : 32 lignes, 1 thread(s)
+### 2026-12-14 21:24:41 rep=2 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 2/4 sur node2 : 32 lignes, 1 thread(s)
+  rang 3/4 sur master : 32 lignes, 1 thread(s)
+  rang 0/4 sur master : 32 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 32 lignes, 1 thread(s)
+[mpi] N=128 np=4 threads=1  temps=0.016197 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=4 threads=1 temps=0.016196907 correct=1
+### 2026-12-14 21:24:42 rep=3 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 2/4 sur node2 : 32 lignes, 1 thread(s)
+  rang 3/4 sur master : 32 lignes, 1 thread(s)
+  rang 0/4 sur master : 32 lignes, 1 thread(s)
+[mpi] N=128 np=4 threads=1  temps=0.022174 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=4 threads=1 temps=0.022174209 correct=1
+  rang 1/4 sur node1 : 32 lignes, 1 thread(s)
+### 2026-12-14 21:24:44 rep=4 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 2/4 sur node2 : 32 lignes, 1 thread(s)
+  rang 3/4 sur master : 32 lignes, 1 thread(s)
+  rang 0/4 sur master : 32 lignes, 1 thread(s)
+[mpi] N=128 np=4 threads=1  temps=0.017039 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=4 threads=1 temps=0.017038541 correct=1
+  rang 1/4 sur node1 : 32 lignes, 1 thread(s)
+### 2026-12-14 21:24:45 rep=5 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 128
+  rang 2/4 sur node2 : 32 lignes, 1 thread(s)
+  rang 3/4 sur master : 32 lignes, 1 thread(s)
+  rang 0/4 sur master : 32 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 32 lignes, 1 thread(s)
+[mpi] N=128 np=4 threads=1  temps=0.035956 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=128 np=4 threads=1 temps=0.035955818 correct=1
+### 2026-12-14 21:24:47 rep=1 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 128 lignes, 4 thread(s)
+[hybride] N=128 np=1 threads=4  temps=0.005091 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=1 threads=4 temps=0.005090812 correct=1
+### 2026-12-14 21:24:48 rep=2 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 128 lignes, 4 thread(s)
+[hybride] N=128 np=1 threads=4  temps=0.005283 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=1 threads=4 temps=0.005283371 correct=1
+### 2026-12-14 21:24:49 rep=3 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 128 lignes, 4 thread(s)
+[hybride] N=128 np=1 threads=4  temps=0.010431 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=1 threads=4 temps=0.010430712 correct=1
+### 2026-12-14 21:24:50 rep=4 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 128 lignes, 4 thread(s)
+[hybride] N=128 np=1 threads=4  temps=0.004929 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=1 threads=4 temps=0.004929297 correct=1
+### 2026-12-14 21:24:51 rep=5 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 128 lignes, 4 thread(s)
+[hybride] N=128 np=1 threads=4  temps=0.004460 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=1 threads=4 temps=0.004459528 correct=1
+### 2026-12-14 21:24:52 rep=1 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 64 lignes, 2 thread(s)
+  rang 0/2 sur master : 64 lignes, 2 thread(s)
+[hybride] N=128 np=2 threads=2  temps=0.039672 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=2 threads=2 temps=0.039672393 correct=1
+### 2026-12-14 21:24:53 rep=2 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 64 lignes, 2 thread(s)
+  rang 0/2 sur master : 64 lignes, 2 thread(s)
+[hybride] N=128 np=2 threads=2  temps=0.032969 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=2 threads=2 temps=0.032968836 correct=1
+### 2026-12-14 21:24:55 rep=3 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/2 sur master : 64 lignes, 2 thread(s)
+  rang 1/2 sur node1 : 64 lignes, 2 thread(s)
+[hybride] N=128 np=2 threads=2  temps=0.017940 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=2 threads=2 temps=0.017940124 correct=1
+### 2026-12-14 21:24:56 rep=4 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 64 lignes, 2 thread(s)
+  rang 0/2 sur master : 64 lignes, 2 thread(s)
+[hybride] N=128 np=2 threads=2  temps=0.017914 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=2 threads=2 temps=0.017914399 correct=1
+### 2026-12-14 21:24:57 rep=5 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/2 sur master : 64 lignes, 2 thread(s)
+  rang 1/2 sur node1 : 64 lignes, 2 thread(s)
+[hybride] N=128 np=2 threads=2  temps=0.020194 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=2 threads=2 temps=0.020194226 correct=1
+### 2026-12-14 21:24:59 rep=1 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 32 lignes, 1 thread(s)
+  rang 3/4 sur master : 32 lignes, 1 thread(s)
+  rang 0/4 sur master : 32 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 32 lignes, 1 thread(s)
+[hybride] N=128 np=4 threads=1  temps=0.044861 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=4 threads=1 temps=0.044860681 correct=1
+### 2026-12-14 21:25:00 rep=2 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 32 lignes, 1 thread(s)
+  rang 3/4 sur master : 32 lignes, 1 thread(s)
+  rang 0/4 sur master : 32 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 32 lignes, 1 thread(s)
+[hybride] N=128 np=4 threads=1  temps=0.037921 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=4 threads=1 temps=0.037921245 correct=1
+### 2026-12-14 21:25:02 rep=3 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 32 lignes, 1 thread(s)
+  rang 3/4 sur master : 32 lignes, 1 thread(s)
+  rang 0/4 sur master : 32 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 32 lignes, 1 thread(s)
+[hybride] N=128 np=4 threads=1  temps=0.039712 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=4 threads=1 temps=0.039711993 correct=1
+### 2026-12-14 21:25:04 rep=4 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 32 lignes, 1 thread(s)
+  rang 3/4 sur master : 32 lignes, 1 thread(s)
+  rang 0/4 sur master : 32 lignes, 1 thread(s)
+[hybride] N=128 np=4 threads=1  temps=0.034817 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=4 threads=1 temps=0.034816504 correct=1
+  rang 1/4 sur node1 : 32 lignes, 1 thread(s)
+### 2026-12-14 21:25:06 rep=5 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 128
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 32 lignes, 1 thread(s)
+  rang 3/4 sur master : 32 lignes, 1 thread(s)
+  rang 0/4 sur master : 32 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 32 lignes, 1 thread(s)
+[hybride] N=128 np=4 threads=1  temps=0.028938 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=128 np=4 threads=1 temps=0.028938221 correct=1
+### 2026-12-14 21:25:08 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 256
+[seq] N=256  temps=0.035682 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=256 np=1 threads=1 temps=0.035682386 correct=1
+### 2026-12-14 21:25:08 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 256
+[seq] N=256  temps=0.036777 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=256 np=1 threads=1 temps=0.036777439 correct=1
+### 2026-12-14 21:25:08 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 256
+[seq] N=256  temps=0.032927 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=256 np=1 threads=1 temps=0.032927275 correct=1
+### 2026-12-14 21:25:08 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 256
+[seq] N=256  temps=0.033077 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=256 np=1 threads=1 temps=0.033076966 correct=1
+### 2026-12-14 21:25:08 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 256
+[seq] N=256  temps=0.032059 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=256 np=1 threads=1 temps=0.032058708 correct=1
+### 2026-12-14 21:25:08 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=1  temps=0.038729 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=1 temps=0.038729163 correct=1
+### 2026-12-14 21:25:08 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=1  temps=0.032650 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=1 temps=0.032650042 correct=1
+### 2026-12-14 21:25:08 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=1  temps=0.034500 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=1 temps=0.034499875 correct=1
+### 2026-12-14 21:25:08 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=1  temps=0.045582 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=1 temps=0.045582282 correct=1
+### 2026-12-14 21:25:08 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=1  temps=0.034885 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=1 temps=0.034884698 correct=1
+### 2026-12-14 21:25:08 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=2  temps=0.032140 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=2 temps=0.032140230 correct=1
+### 2026-12-14 21:25:08 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=2  temps=0.035700 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=2 temps=0.035700036 correct=1
+### 2026-12-14 21:25:09 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=2  temps=0.030562 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=2 temps=0.030562462 correct=1
+### 2026-12-14 21:25:09 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=2  temps=0.034729 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=2 temps=0.034728974 correct=1
+### 2026-12-14 21:25:09 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=2  temps=0.034137 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=2 temps=0.034136580 correct=1
+### 2026-12-14 21:25:09 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=4  temps=0.032527 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=4 temps=0.032527363 correct=1
+### 2026-12-14 21:25:09 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=4  temps=0.031779 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=4 temps=0.031779486 correct=1
+### 2026-12-14 21:25:09 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=4  temps=0.032971 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=4 temps=0.032971191 correct=1
+### 2026-12-14 21:25:09 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=4  temps=0.032176 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=4 temps=0.032176028 correct=1
+### 2026-12-14 21:25:09 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 256
+[omp] N=256 threads=4  temps=0.032572 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=256 np=1 threads=4 temps=0.032571750 correct=1
+### 2026-12-14 21:25:09 rep=1 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 0/1 sur master : 256 lignes, 1 thread(s)
+[mpi] N=256 np=1 threads=1  temps=0.026725 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=1 threads=1 temps=0.026724702 correct=1
+### 2026-12-14 21:25:10 rep=2 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 0/1 sur master : 256 lignes, 1 thread(s)
+[mpi] N=256 np=1 threads=1  temps=0.033838 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=1 threads=1 temps=0.033838459 correct=1
+### 2026-12-14 21:25:11 rep=3 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 0/1 sur master : 256 lignes, 1 thread(s)
+[mpi] N=256 np=1 threads=1  temps=0.036490 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=1 threads=1 temps=0.036489797 correct=1
+### 2026-12-14 21:25:12 rep=4 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 0/1 sur master : 256 lignes, 1 thread(s)
+[mpi] N=256 np=1 threads=1  temps=0.033376 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=1 threads=1 temps=0.033376269 correct=1
+### 2026-12-14 21:25:13 rep=5 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 0/1 sur master : 256 lignes, 1 thread(s)
+[mpi] N=256 np=1 threads=1  temps=0.070688 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=1 threads=1 temps=0.070687844 correct=1
+### 2026-12-14 21:25:15 rep=1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 1/2 sur node1 : 128 lignes, 1 thread(s)
+  rang 0/2 sur master : 128 lignes, 1 thread(s)
+[mpi] N=256 np=2 threads=1  temps=0.049565 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=2 threads=1 temps=0.049564564 correct=1
+### 2026-12-14 21:25:16 rep=2 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 1/2 sur node1 : 128 lignes, 1 thread(s)
+  rang 0/2 sur master : 128 lignes, 1 thread(s)
+[mpi] N=256 np=2 threads=1  temps=0.075693 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=2 threads=1 temps=0.075693329 correct=1
+### 2026-12-14 21:25:17 rep=3 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 1/2 sur node1 : 128 lignes, 1 thread(s)
+  rang 0/2 sur master : 128 lignes, 1 thread(s)
+[mpi] N=256 np=2 threads=1  temps=0.036059 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=2 threads=1 temps=0.036059030 correct=1
+### 2026-12-14 21:25:18 rep=4 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 0/2 sur master : 128 lignes, 1 thread(s)
+  rang 1/2 sur node1 : 128 lignes, 1 thread(s)
+[mpi] N=256 np=2 threads=1  temps=0.045553 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=2 threads=1 temps=0.045552815 correct=1
+### 2026-12-14 21:25:20 rep=5 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 1/2 sur node1 : 128 lignes, 1 thread(s)
+  rang 0/2 sur master : 128 lignes, 1 thread(s)
+[mpi] N=256 np=2 threads=1  temps=0.068989 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=2 threads=1 temps=0.068988727 correct=1
+### 2026-12-14 21:25:21 rep=1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 1/3 sur node1 : 85 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 85 lignes, 1 thread(s)
+  rang 0/3 sur master : 86 lignes, 1 thread(s)
+[mpi] N=256 np=3 threads=1  temps=0.080260 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=3 threads=1 temps=0.080259599 correct=1
+### 2026-12-14 21:25:22 rep=2 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 1/3 sur node1 : 85 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 85 lignes, 1 thread(s)
+  rang 0/3 sur master : 86 lignes, 1 thread(s)
+[mpi] N=256 np=3 threads=1  temps=0.059157 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=3 threads=1 temps=0.059157240 correct=1
+### 2026-12-14 21:25:23 rep=3 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 1/3 sur node1 : 85 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 85 lignes, 1 thread(s)
+  rang 0/3 sur master : 86 lignes, 1 thread(s)
+[mpi] N=256 np=3 threads=1  temps=0.225156 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=3 threads=1 temps=0.225156096 correct=1
+### 2026-12-14 21:25:24 rep=4 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 1/3 sur node1 : 85 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 85 lignes, 1 thread(s)
+  rang 0/3 sur master : 86 lignes, 1 thread(s)
+[mpi] N=256 np=3 threads=1  temps=0.054128 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=3 threads=1 temps=0.054127946 correct=1
+### 2026-12-14 21:25:26 rep=5 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 1/3 sur node1 : 85 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 85 lignes, 1 thread(s)
+  rang 0/3 sur master : 86 lignes, 1 thread(s)
+[mpi] N=256 np=3 threads=1  temps=0.049814 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=3 threads=1 temps=0.049814461 correct=1
+### 2026-12-14 21:25:27 rep=1 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 2/4 sur node2 : 64 lignes, 1 thread(s)
+  rang 3/4 sur master : 64 lignes, 1 thread(s)
+  rang 0/4 sur master : 64 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 64 lignes, 1 thread(s)
+[mpi] N=256 np=4 threads=1  temps=0.067311 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=4 threads=1 temps=0.067310605 correct=1
+### 2026-12-14 21:25:28 rep=2 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 2/4 sur node2 : 64 lignes, 1 thread(s)
+  rang 3/4 sur master : 64 lignes, 1 thread(s)
+  rang 0/4 sur master : 64 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 64 lignes, 1 thread(s)
+[mpi] N=256 np=4 threads=1  temps=0.068868 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=4 threads=1 temps=0.068867791 correct=1
+### 2026-12-14 21:25:30 rep=3 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 2/4 sur node2 : 64 lignes, 1 thread(s)
+  rang 3/4 sur master : 64 lignes, 1 thread(s)
+  rang 0/4 sur master : 64 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 64 lignes, 1 thread(s)
+[mpi] N=256 np=4 threads=1  temps=0.098092 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=4 threads=1 temps=0.098092023 correct=1
+### 2026-12-14 21:25:31 rep=4 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 2/4 sur node2 : 64 lignes, 1 thread(s)
+  rang 3/4 sur master : 64 lignes, 1 thread(s)
+  rang 0/4 sur master : 64 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 64 lignes, 1 thread(s)
+[mpi] N=256 np=4 threads=1  temps=0.076402 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=256 np=4 threads=1 temps=0.076402034 correct=1
+### 2026-12-14 21:25:33 rep=5 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 256
+  rang 2/4 sur node2 : 64 lignes, 1 thread(s)
+  rang 3/4 sur master : 64 lignes, 1 thread(s)
+  rang 0/4 sur master : 64 lignes, 1 thread(s)
+[mpi] N=256 np=4 threads=1  temps=0.063456 s  erreur_max=0.000e+00  -> OK
+  rang 1/4 sur node1 : 64 lignes, 1 thread(s)
+RESULT partie=B version=mpi N=256 np=4 threads=1 temps=0.063456160 correct=1
+### 2026-12-14 21:25:34 rep=1 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 256 lignes, 4 thread(s)
+[hybride] N=256 np=1 threads=4  temps=0.043750 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=1 threads=4 temps=0.043749773 correct=1
+### 2026-12-14 21:25:35 rep=2 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 256 lignes, 4 thread(s)
+[hybride] N=256 np=1 threads=4  temps=0.033612 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=1 threads=4 temps=0.033611745 correct=1
+### 2026-12-14 21:25:36 rep=3 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 256 lignes, 4 thread(s)
+[hybride] N=256 np=1 threads=4  temps=0.053185 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=1 threads=4 temps=0.053184830 correct=1
+### 2026-12-14 21:25:37 rep=4 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 256 lignes, 4 thread(s)
+[hybride] N=256 np=1 threads=4  temps=0.036306 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=1 threads=4 temps=0.036306116 correct=1
+### 2026-12-14 21:25:38 rep=5 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 256 lignes, 4 thread(s)
+[hybride] N=256 np=1 threads=4  temps=0.046067 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=1 threads=4 temps=0.046066579 correct=1
+### 2026-12-14 21:25:40 rep=1 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 128 lignes, 2 thread(s)
+  rang 0/2 sur master : 128 lignes, 2 thread(s)
+[hybride] N=256 np=2 threads=2  temps=0.068089 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=2 threads=2 temps=0.068089062 correct=1
+### 2026-12-14 21:25:41 rep=2 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 128 lignes, 2 thread(s)
+  rang 0/2 sur master : 128 lignes, 2 thread(s)
+[hybride] N=256 np=2 threads=2  temps=0.047505 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=2 threads=2 temps=0.047505450 correct=1
+### 2026-12-14 21:25:42 rep=3 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 128 lignes, 2 thread(s)
+  rang 0/2 sur master : 128 lignes, 2 thread(s)
+[hybride] N=256 np=2 threads=2  temps=0.057088 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=2 threads=2 temps=0.057088269 correct=1
+### 2026-12-14 21:25:43 rep=4 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 128 lignes, 2 thread(s)
+  rang 0/2 sur master : 128 lignes, 2 thread(s)
+[hybride] N=256 np=2 threads=2  temps=0.093049 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=2 threads=2 temps=0.093048506 correct=1
+### 2026-12-14 21:25:44 rep=5 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 128 lignes, 2 thread(s)
+  rang 0/2 sur master : 128 lignes, 2 thread(s)
+[hybride] N=256 np=2 threads=2  temps=0.043313 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=2 threads=2 temps=0.043312947 correct=1
+### 2026-12-14 21:25:46 rep=1 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 64 lignes, 1 thread(s)
+  rang 3/4 sur master : 64 lignes, 1 thread(s)
+  rang 0/4 sur master : 64 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 64 lignes, 1 thread(s)
+[hybride] N=256 np=4 threads=1  temps=0.082444 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=4 threads=1 temps=0.082444317 correct=1
+### 2026-12-14 21:25:47 rep=2 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 64 lignes, 1 thread(s)
+  rang 3/4 sur master : 64 lignes, 1 thread(s)
+  rang 0/4 sur master : 64 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 64 lignes, 1 thread(s)
+[hybride] N=256 np=4 threads=1  temps=0.144653 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=4 threads=1 temps=0.144652753 correct=1
+### 2026-12-14 21:25:49 rep=3 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 64 lignes, 1 thread(s)
+  rang 3/4 sur master : 64 lignes, 1 thread(s)
+  rang 0/4 sur master : 64 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 64 lignes, 1 thread(s)
+[hybride] N=256 np=4 threads=1  temps=0.211641 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=4 threads=1 temps=0.211640778 correct=1
+### 2026-12-14 21:25:51 rep=4 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 64 lignes, 1 thread(s)
+  rang 3/4 sur master : 64 lignes, 1 thread(s)
+  rang 0/4 sur master : 64 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 64 lignes, 1 thread(s)
+[hybride] N=256 np=4 threads=1  temps=0.079777 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=4 threads=1 temps=0.079777406 correct=1
+### 2026-12-14 21:25:53 rep=5 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 256
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 64 lignes, 1 thread(s)
+  rang 3/4 sur master : 64 lignes, 1 thread(s)
+  rang 0/4 sur master : 64 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 64 lignes, 1 thread(s)
+[hybride] N=256 np=4 threads=1  temps=0.128167 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=256 np=4 threads=1 temps=0.128166919 correct=1
+### 2026-12-14 21:25:55 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 512
+[seq] N=512  temps=0.519184 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=512 np=1 threads=1 temps=0.519184390 correct=1
+### 2026-12-14 21:25:56 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 512
+[seq] N=512  temps=0.446179 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=512 np=1 threads=1 temps=0.446178726 correct=1
+### 2026-12-14 21:25:56 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 512
+[seq] N=512  temps=0.439518 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=512 np=1 threads=1 temps=0.439518377 correct=1
+### 2026-12-14 21:25:57 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 512
+[seq] N=512  temps=0.440271 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=512 np=1 threads=1 temps=0.440271298 correct=1
+### 2026-12-14 21:25:57 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 512
+[seq] N=512  temps=0.459458 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=512 np=1 threads=1 temps=0.459457632 correct=1
+### 2026-12-14 21:25:58 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=1  temps=0.484236 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=1 temps=0.484236344 correct=1
+### 2026-12-14 21:25:58 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=1  temps=0.360157 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=1 temps=0.360156919 correct=1
+### 2026-12-14 21:25:59 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=1  temps=0.288160 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=1 temps=0.288160488 correct=1
+### 2026-12-14 21:25:59 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=1  temps=0.315683 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=1 temps=0.315683346 correct=1
+### 2026-12-14 21:26:00 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=1  temps=0.278451 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=1 temps=0.278451109 correct=1
+### 2026-12-14 21:26:00 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=2  temps=0.279764 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=2 temps=0.279763523 correct=1
+### 2026-12-14 21:26:00 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=2  temps=0.263849 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=2 temps=0.263849260 correct=1
+### 2026-12-14 21:26:01 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=2  temps=0.262431 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=2 temps=0.262430569 correct=1
+### 2026-12-14 21:26:01 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=2  temps=0.261968 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=2 temps=0.261968085 correct=1
+### 2026-12-14 21:26:01 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=2  temps=0.327235 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=2 temps=0.327235327 correct=1
+### 2026-12-14 21:26:02 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=4  temps=0.288945 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=4 temps=0.288944993 correct=1
+### 2026-12-14 21:26:02 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=4  temps=0.255121 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=4 temps=0.255120728 correct=1
+### 2026-12-14 21:26:02 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=4  temps=0.255647 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=4 temps=0.255647084 correct=1
+### 2026-12-14 21:26:03 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=4  temps=0.248078 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=4 temps=0.248077997 correct=1
+### 2026-12-14 21:26:03 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 512
+[omp] N=512 threads=4  temps=0.242925 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=512 np=1 threads=4 temps=0.242925100 correct=1
+### 2026-12-14 21:26:03 rep=1 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 0/1 sur master : 512 lignes, 1 thread(s)
+[mpi] N=512 np=1 threads=1  temps=0.211227 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=1 threads=1 temps=0.211226696 correct=1
+### 2026-12-14 21:26:04 rep=2 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 0/1 sur master : 512 lignes, 1 thread(s)
+[mpi] N=512 np=1 threads=1  temps=0.477138 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=1 threads=1 temps=0.477137868 correct=1
+### 2026-12-14 21:26:06 rep=3 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 0/1 sur master : 512 lignes, 1 thread(s)
+[mpi] N=512 np=1 threads=1  temps=0.527329 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=1 threads=1 temps=0.527329306 correct=1
+### 2026-12-14 21:26:08 rep=4 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 0/1 sur master : 512 lignes, 1 thread(s)
+[mpi] N=512 np=1 threads=1  temps=0.480423 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=1 threads=1 temps=0.480423498 correct=1
+### 2026-12-14 21:26:10 rep=5 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 0/1 sur master : 512 lignes, 1 thread(s)
+[mpi] N=512 np=1 threads=1  temps=0.478852 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=1 threads=1 temps=0.478852104 correct=1
+### 2026-12-14 21:26:12 rep=1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 1/2 sur node1 : 256 lignes, 1 thread(s)
+  rang 0/2 sur master : 256 lignes, 1 thread(s)
+[mpi] N=512 np=2 threads=1  temps=0.484784 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=2 threads=1 temps=0.484784310 correct=1
+### 2026-12-14 21:26:14 rep=2 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 0/2 sur master : 256 lignes, 1 thread(s)
+  rang 1/2 sur node1 : 256 lignes, 1 thread(s)
+[mpi] N=512 np=2 threads=1  temps=0.554620 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=2 threads=1 temps=0.554620088 correct=1
+### 2026-12-14 21:26:16 rep=3 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 1/2 sur node1 : 256 lignes, 1 thread(s)
+  rang 0/2 sur master : 256 lignes, 1 thread(s)
+[mpi] N=512 np=2 threads=1  temps=0.452568 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=2 threads=1 temps=0.452568350 correct=1
+### 2026-12-14 21:26:18 rep=4 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 1/2 sur node1 : 256 lignes, 1 thread(s)
+  rang 0/2 sur master : 256 lignes, 1 thread(s)
+[mpi] N=512 np=2 threads=1  temps=0.299308 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=2 threads=1 temps=0.299307740 correct=1
+### 2026-12-14 21:26:20 rep=5 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 1/2 sur node1 : 256 lignes, 1 thread(s)
+  rang 0/2 sur master : 256 lignes, 1 thread(s)
+[mpi] N=512 np=2 threads=1  temps=0.411715 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=2 threads=1 temps=0.411714885 correct=1
+### 2026-12-14 21:26:22 rep=1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 1/3 sur node1 : 171 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 170 lignes, 1 thread(s)
+  rang 0/3 sur master : 171 lignes, 1 thread(s)
+[mpi] N=512 np=3 threads=1  temps=0.451994 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=3 threads=1 temps=0.451994438 correct=1
+### 2026-12-14 21:26:24 rep=2 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 1/3 sur node1 : 171 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 170 lignes, 1 thread(s)
+  rang 0/3 sur master : 171 lignes, 1 thread(s)
+[mpi] N=512 np=3 threads=1  temps=0.416845 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=3 threads=1 temps=0.416844932 correct=1
+### 2026-12-14 21:26:26 rep=3 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 1/3 sur node1 : 171 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 170 lignes, 1 thread(s)
+  rang 0/3 sur master : 171 lignes, 1 thread(s)
+[mpi] N=512 np=3 threads=1  temps=0.507521 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=3 threads=1 temps=0.507520793 correct=1
+### 2026-12-14 21:26:28 rep=4 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 1/3 sur node1 : 171 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 170 lignes, 1 thread(s)
+  rang 0/3 sur master : 171 lignes, 1 thread(s)
+[mpi] N=512 np=3 threads=1  temps=0.336565 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=3 threads=1 temps=0.336564765 correct=1
+### 2026-12-14 21:26:30 rep=5 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 1/3 sur node1 : 171 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 170 lignes, 1 thread(s)
+  rang 0/3 sur master : 171 lignes, 1 thread(s)
+[mpi] N=512 np=3 threads=1  temps=0.434078 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=3 threads=1 temps=0.434078099 correct=1
+### 2026-12-14 21:26:32 rep=1 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 2/4 sur node2 : 128 lignes, 1 thread(s)
+  rang 3/4 sur master : 128 lignes, 1 thread(s)
+  rang 0/4 sur master : 128 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 128 lignes, 1 thread(s)
+[mpi] N=512 np=4 threads=1  temps=0.806660 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=4 threads=1 temps=0.806660000 correct=1
+### 2026-12-14 21:26:34 rep=2 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 2/4 sur node2 : 128 lignes, 1 thread(s)
+  rang 3/4 sur master : 128 lignes, 1 thread(s)
+  rang 0/4 sur master : 128 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 128 lignes, 1 thread(s)
+[mpi] N=512 np=4 threads=1  temps=0.853328 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=4 threads=1 temps=0.853327897 correct=1
+### 2026-12-14 21:26:38 rep=3 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 2/4 sur node2 : 128 lignes, 1 thread(s)
+  rang 3/4 sur master : 128 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 128 lignes, 1 thread(s)
+  rang 0/4 sur master : 128 lignes, 1 thread(s)
+[mpi] N=512 np=4 threads=1  temps=0.526498 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=4 threads=1 temps=0.526497735 correct=1
+### 2026-12-14 21:26:40 rep=4 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 2/4 sur node2 : 128 lignes, 1 thread(s)
+  rang 3/4 sur master : 128 lignes, 1 thread(s)
+  rang 0/4 sur master : 128 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 128 lignes, 1 thread(s)
+[mpi] N=512 np=4 threads=1  temps=0.472031 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=4 threads=1 temps=0.472031382 correct=1
+### 2026-12-14 21:26:42 rep=5 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 512
+  rang 2/4 sur node2 : 128 lignes, 1 thread(s)
+  rang 3/4 sur master : 128 lignes, 1 thread(s)
+  rang 0/4 sur master : 128 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 128 lignes, 1 thread(s)
+[mpi] N=512 np=4 threads=1  temps=0.440412 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=512 np=4 threads=1 temps=0.440411847 correct=1
+### 2026-12-14 21:26:44 rep=1 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 512 lignes, 4 thread(s)
+[hybride] N=512 np=1 threads=4  temps=0.432162 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=1 threads=4 temps=0.432161684 correct=1
+### 2026-12-14 21:26:46 rep=2 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 512 lignes, 4 thread(s)
+[hybride] N=512 np=1 threads=4  temps=0.294772 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=1 threads=4 temps=0.294772230 correct=1
+### 2026-12-14 21:26:47 rep=3 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 512 lignes, 4 thread(s)
+[hybride] N=512 np=1 threads=4  temps=0.375770 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=1 threads=4 temps=0.375769876 correct=1
+### 2026-12-14 21:26:49 rep=4 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 512 lignes, 4 thread(s)
+[hybride] N=512 np=1 threads=4  temps=0.347353 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=1 threads=4 temps=0.347352658 correct=1
+### 2026-12-14 21:26:50 rep=5 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 512 lignes, 4 thread(s)
+[hybride] N=512 np=1 threads=4  temps=0.253600 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=1 threads=4 temps=0.253599579 correct=1
+### 2026-12-14 21:26:52 rep=1 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 256 lignes, 2 thread(s)
+  rang 0/2 sur master : 256 lignes, 2 thread(s)
+[hybride] N=512 np=2 threads=2  temps=0.428798 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=2 threads=2 temps=0.428798424 correct=1
+### 2026-12-14 21:26:53 rep=2 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 256 lignes, 2 thread(s)
+  rang 0/2 sur master : 256 lignes, 2 thread(s)
+[hybride] N=512 np=2 threads=2  temps=0.387602 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=2 threads=2 temps=0.387601772 correct=1
+### 2026-12-14 21:26:55 rep=3 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 256 lignes, 2 thread(s)
+  rang 0/2 sur master : 256 lignes, 2 thread(s)
+[hybride] N=512 np=2 threads=2  temps=0.564217 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=2 threads=2 temps=0.564216710 correct=1
+### 2026-12-14 21:26:56 rep=4 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 256 lignes, 2 thread(s)
+  rang 0/2 sur master : 256 lignes, 2 thread(s)
+[hybride] N=512 np=2 threads=2  temps=0.636759 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=2 threads=2 temps=0.636758679 correct=1
+### 2026-12-14 21:26:58 rep=5 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 256 lignes, 2 thread(s)
+  rang 0/2 sur master : 256 lignes, 2 thread(s)
+[hybride] N=512 np=2 threads=2  temps=0.436584 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=2 threads=2 temps=0.436584093 correct=1
+### 2026-12-14 21:27:00 rep=1 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 128 lignes, 1 thread(s)
+  rang 3/4 sur master : 128 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 128 lignes, 1 thread(s)
+  rang 0/4 sur master : 128 lignes, 1 thread(s)
+[hybride] N=512 np=4 threads=1  temps=0.564385 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=4 threads=1 temps=0.564384688 correct=1
+### 2026-12-14 21:27:03 rep=2 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 128 lignes, 1 thread(s)
+  rang 3/4 sur master : 128 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 128 lignes, 1 thread(s)
+  rang 0/4 sur master : 128 lignes, 1 thread(s)
+[hybride] N=512 np=4 threads=1  temps=0.669153 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=4 threads=1 temps=0.669153092 correct=1
+### 2026-12-14 21:27:07 rep=3 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 128 lignes, 1 thread(s)
+  rang 3/4 sur master : 128 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 128 lignes, 1 thread(s)
+  rang 0/4 sur master : 128 lignes, 1 thread(s)
+[hybride] N=512 np=4 threads=1  temps=1.044391 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=4 threads=1 temps=1.044391365 correct=1
+### 2026-12-14 21:27:09 rep=4 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 128 lignes, 1 thread(s)
+  rang 3/4 sur master : 128 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 128 lignes, 1 thread(s)
+  rang 0/4 sur master : 128 lignes, 1 thread(s)
+[hybride] N=512 np=4 threads=1  temps=0.697245 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=4 threads=1 temps=0.697244708 correct=1
+### 2026-12-14 21:27:12 rep=5 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 512
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 128 lignes, 1 thread(s)
+  rang 3/4 sur master : 128 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 128 lignes, 1 thread(s)
+  rang 0/4 sur master : 128 lignes, 1 thread(s)
+[hybride] N=512 np=4 threads=1  temps=0.595796 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=512 np=4 threads=1 temps=0.595796164 correct=1
+### 2026-12-14 21:27:14 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 1024
+[seq] N=1024  temps=3.808937 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=1024 np=1 threads=1 temps=3.808937433 correct=1
+### 2026-12-14 21:27:18 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 1024
+[seq] N=1024  temps=4.009128 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=1024 np=1 threads=1 temps=4.009127815 correct=1
+### 2026-12-14 21:27:22 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 1024
+[seq] N=1024  temps=4.188493 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=1024 np=1 threads=1 temps=4.188493411 correct=1
+### 2026-12-14 21:27:27 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 1024
+[seq] N=1024  temps=4.161336 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=1024 np=1 threads=1 temps=4.161336000 correct=1
+### 2026-12-14 21:27:31 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_seq 1024
+[seq] N=1024  temps=3.145595 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=seq N=1024 np=1 threads=1 temps=3.145595422 correct=1
+### 2026-12-14 21:27:34 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=1  temps=4.631641 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=1 temps=4.631640914 correct=1
+### 2026-12-14 21:27:39 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=1  temps=3.645768 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=1 temps=3.645767590 correct=1
+### 2026-12-14 21:27:43 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=1  temps=3.657345 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=1 temps=3.657345064 correct=1
+### 2026-12-14 21:27:46 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=1  temps=3.148209 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=1 temps=3.148208635 correct=1
+### 2026-12-14 21:27:50 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=1  temps=3.477037 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=1 temps=3.477036619 correct=1
+### 2026-12-14 21:27:53 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=2  temps=3.120728 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=2 temps=3.120727824 correct=1
+### 2026-12-14 21:27:56 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=2  temps=3.316506 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=2 temps=3.316506195 correct=1
+### 2026-12-14 21:28:00 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=2  temps=3.937885 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=2 temps=3.937885223 correct=1
+### 2026-12-14 21:28:04 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=2  temps=5.091657 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=2 temps=5.091657226 correct=1
+### 2026-12-14 21:28:09 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=2  temps=4.938999 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=2 temps=4.938998523 correct=1
+### 2026-12-14 21:28:14 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=4  temps=4.740248 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=4 temps=4.740248096 correct=1
+### 2026-12-14 21:28:19 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=4  temps=4.841687 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=4 temps=4.841687066 correct=1
+### 2026-12-14 21:28:24 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=4  temps=3.494529 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=4 temps=3.494528836 correct=1
+### 2026-12-14 21:28:28 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=4  temps=3.199202 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=4 temps=3.199201828 correct=1
+### 2026-12-14 21:28:31 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/matrice_omp 1024
+[omp] N=1024 threads=4  temps=3.625692 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=omp N=1024 np=1 threads=4 temps=3.625692285 correct=1
+### 2026-12-14 21:28:35 rep=1 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 0/1 sur master : 1024 lignes, 1 thread(s)
+[mpi] N=1024 np=1 threads=1  temps=4.694746 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=1 threads=1 temps=4.694745506 correct=1
+### 2026-12-14 21:28:41 rep=2 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 0/1 sur master : 1024 lignes, 1 thread(s)
+[mpi] N=1024 np=1 threads=1  temps=3.960751 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=1 threads=1 temps=3.960750572 correct=1
+### 2026-12-14 21:28:46 rep=3 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 0/1 sur master : 1024 lignes, 1 thread(s)
+[mpi] N=1024 np=1 threads=1  temps=3.778517 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=1 threads=1 temps=3.778517299 correct=1
+### 2026-12-14 21:28:52 rep=4 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 0/1 sur master : 1024 lignes, 1 thread(s)
+[mpi] N=1024 np=1 threads=1  temps=3.645238 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=1 threads=1 temps=3.645238274 correct=1
+### 2026-12-14 21:28:56 rep=5 OMP_NUM_THREADS=1 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 0/1 sur master : 1024 lignes, 1 thread(s)
+[mpi] N=1024 np=1 threads=1  temps=3.658926 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=1 threads=1 temps=3.658926181 correct=1
+### 2026-12-14 21:29:02 rep=1 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 1/2 sur node1 : 512 lignes, 1 thread(s)
+  rang 0/2 sur master : 512 lignes, 1 thread(s)
+[mpi] N=1024 np=2 threads=1  temps=2.660867 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=2 threads=1 temps=2.660867385 correct=1
+### 2026-12-14 21:29:06 rep=2 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 1/2 sur node1 : 512 lignes, 1 thread(s)
+  rang 0/2 sur master : 512 lignes, 1 thread(s)
+[mpi] N=1024 np=2 threads=1  temps=2.429853 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=2 threads=1 temps=2.429853033 correct=1
+### 2026-12-14 21:29:10 rep=3 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 1/2 sur node1 : 512 lignes, 1 thread(s)
+  rang 0/2 sur master : 512 lignes, 1 thread(s)
+[mpi] N=1024 np=2 threads=1  temps=3.158094 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=2 threads=1 temps=3.158093787 correct=1
+### 2026-12-14 21:29:15 rep=4 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 1/2 sur node1 : 512 lignes, 1 thread(s)
+  rang 0/2 sur master : 512 lignes, 1 thread(s)
+[mpi] N=1024 np=2 threads=1  temps=3.729742 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=2 threads=1 temps=3.729741790 correct=1
+### 2026-12-14 21:29:20 rep=5 OMP_NUM_THREADS=1 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 1/2 sur node1 : 512 lignes, 1 thread(s)
+  rang 0/2 sur master : 512 lignes, 1 thread(s)
+[mpi] N=1024 np=2 threads=1  temps=2.084682 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=2 threads=1 temps=2.084682396 correct=1
+### 2026-12-14 21:29:24 rep=1 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 1/3 sur node1 : 341 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 341 lignes, 1 thread(s)
+  rang 0/3 sur master : 342 lignes, 1 thread(s)
+[mpi] N=1024 np=3 threads=1  temps=3.389404 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=3 threads=1 temps=3.389404331 correct=1
+### 2026-12-14 21:29:30 rep=2 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 1/3 sur node1 : 341 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 341 lignes, 1 thread(s)
+  rang 0/3 sur master : 342 lignes, 1 thread(s)
+[mpi] N=1024 np=3 threads=1  temps=2.145608 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=3 threads=1 temps=2.145608173 correct=1
+### 2026-12-14 21:29:33 rep=3 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 1/3 sur node1 : 341 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 341 lignes, 1 thread(s)
+  rang 0/3 sur master : 342 lignes, 1 thread(s)
+[mpi] N=1024 np=3 threads=1  temps=2.824340 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=3 threads=1 temps=2.824339633 correct=1
+### 2026-12-14 21:29:38 rep=4 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 1/3 sur node1 : 341 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 341 lignes, 1 thread(s)
+  rang 0/3 sur master : 342 lignes, 1 thread(s)
+[mpi] N=1024 np=3 threads=1  temps=2.285433 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=3 threads=1 temps=2.285432541 correct=1
+### 2026-12-14 21:29:42 rep=5 OMP_NUM_THREADS=1 : mpirun -np 3 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 1/3 sur node1 : 341 lignes, 1 thread(s)
+  rang 2/3 sur node2 : 341 lignes, 1 thread(s)
+  rang 0/3 sur master : 342 lignes, 1 thread(s)
+[mpi] N=1024 np=3 threads=1  temps=2.218075 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=3 threads=1 temps=2.218075335 correct=1
+### 2026-12-14 21:29:45 rep=1 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 2/4 sur node2 : 256 lignes, 1 thread(s)
+  rang 3/4 sur master : 256 lignes, 1 thread(s)
+  rang 0/4 sur master : 256 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 256 lignes, 1 thread(s)
+[mpi] N=1024 np=4 threads=1  temps=3.656149 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=4 threads=1 temps=3.656149329 correct=1
+### 2026-12-14 21:29:51 rep=2 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 2/4 sur node2 : 256 lignes, 1 thread(s)
+  rang 3/4 sur master : 256 lignes, 1 thread(s)
+  rang 0/4 sur master : 256 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 256 lignes, 1 thread(s)
+[mpi] N=1024 np=4 threads=1  temps=3.993303 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=4 threads=1 temps=3.993303177 correct=1
+### 2026-12-14 21:29:57 rep=3 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 2/4 sur node2 : 256 lignes, 1 thread(s)
+  rang 3/4 sur master : 256 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 256 lignes, 1 thread(s)
+  rang 0/4 sur master : 256 lignes, 1 thread(s)
+[mpi] N=1024 np=4 threads=1  temps=3.530920 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=4 threads=1 temps=3.530920090 correct=1
+### 2026-12-14 21:30:03 rep=4 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 2/4 sur node2 : 256 lignes, 1 thread(s)
+  rang 3/4 sur master : 256 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 256 lignes, 1 thread(s)
+  rang 0/4 sur master : 256 lignes, 1 thread(s)
+[mpi] N=1024 np=4 threads=1  temps=3.139843 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=4 threads=1 temps=3.139843192 correct=1
+### 2026-12-14 21:30:07 rep=5 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_mpi 1024
+  rang 2/4 sur node2 : 256 lignes, 1 thread(s)
+  rang 3/4 sur master : 256 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 256 lignes, 1 thread(s)
+  rang 0/4 sur master : 256 lignes, 1 thread(s)
+[mpi] N=1024 np=4 threads=1  temps=3.171328 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=mpi N=1024 np=4 threads=1 temps=3.171327507 correct=1
+### 2026-12-14 21:30:12 rep=1 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 1024 lignes, 4 thread(s)
+[hybride] N=1024 np=1 threads=4  temps=4.913586 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=1 threads=4 temps=4.913585638 correct=1
+### 2026-12-14 21:30:19 rep=2 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 1024 lignes, 4 thread(s)
+[hybride] N=1024 np=1 threads=4  temps=4.611391 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=1 threads=4 temps=4.611391203 correct=1
+### 2026-12-14 21:30:25 rep=3 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 1024 lignes, 4 thread(s)
+[hybride] N=1024 np=1 threads=4  temps=5.815211 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=1 threads=4 temps=5.815211082 correct=1
+### 2026-12-14 21:30:33 rep=4 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 1024 lignes, 4 thread(s)
+[hybride] N=1024 np=1 threads=4  temps=3.452819 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=1 threads=4 temps=3.452818678 correct=1
+### 2026-12-14 21:30:38 rep=5 OMP_NUM_THREADS=4 : mpirun -np 1 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 0/1 sur master : 1024 lignes, 4 thread(s)
+[hybride] N=1024 np=1 threads=4  temps=4.007303 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=1 threads=4 temps=4.007302503 correct=1
+### 2026-12-14 21:30:44 rep=1 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 512 lignes, 2 thread(s)
+  rang 0/2 sur master : 512 lignes, 2 thread(s)
+[hybride] N=1024 np=2 threads=2  temps=2.966566 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=2 threads=2 temps=2.966566017 correct=1
+### 2026-12-14 21:30:48 rep=2 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 512 lignes, 2 thread(s)
+  rang 0/2 sur master : 512 lignes, 2 thread(s)
+[hybride] N=1024 np=2 threads=2  temps=2.876724 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=2 threads=2 temps=2.876724141 correct=1
+### 2026-12-14 21:30:52 rep=3 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 512 lignes, 2 thread(s)
+  rang 0/2 sur master : 512 lignes, 2 thread(s)
+[hybride] N=1024 np=2 threads=2  temps=1.730746 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=2 threads=2 temps=1.730746022 correct=1
+### 2026-12-14 21:30:55 rep=4 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 512 lignes, 2 thread(s)
+  rang 0/2 sur master : 512 lignes, 2 thread(s)
+[hybride] N=1024 np=2 threads=2  temps=4.598822 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=2 threads=2 temps=4.598822232 correct=1
+### 2026-12-14 21:31:01 rep=5 OMP_NUM_THREADS=2 : mpirun -np 2 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 1/2 sur node1 : 512 lignes, 2 thread(s)
+  rang 0/2 sur master : 512 lignes, 2 thread(s)
+[hybride] N=1024 np=2 threads=2  temps=3.172154 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=2 threads=2 temps=3.172153547 correct=1
+### 2026-12-14 21:31:05 rep=1 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 256 lignes, 1 thread(s)
+  rang 3/4 sur master : 256 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 256 lignes, 1 thread(s)
+  rang 0/4 sur master : 256 lignes, 1 thread(s)
+[hybride] N=1024 np=4 threads=1  temps=4.237314 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=4 threads=1 temps=4.237313785 correct=1
+### 2026-12-14 21:31:12 rep=2 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 256 lignes, 1 thread(s)
+  rang 3/4 sur master : 256 lignes, 1 thread(s)
+  rang 0/4 sur master : 256 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 256 lignes, 1 thread(s)
+[hybride] N=1024 np=4 threads=1  temps=4.084957 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=4 threads=1 temps=4.084956628 correct=1
+### 2026-12-14 21:31:17 rep=3 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 256 lignes, 1 thread(s)
+  rang 3/4 sur master : 256 lignes, 1 thread(s)
+  rang 0/4 sur master : 256 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 256 lignes, 1 thread(s)
+[hybride] N=1024 np=4 threads=1  temps=3.709876 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=4 threads=1 temps=3.709875939 correct=1
+### 2026-12-14 21:31:23 rep=4 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 256 lignes, 1 thread(s)
+  rang 3/4 sur master : 256 lignes, 1 thread(s)
+  rang 0/4 sur master : 256 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 256 lignes, 1 thread(s)
+[hybride] N=1024 np=4 threads=1  temps=3.747679 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=4 threads=1 temps=3.747678730 correct=1
+### 2026-12-14 21:31:29 rep=5 OMP_NUM_THREADS=1 : mpirun -np 4 --bind-to none --mca plm_rsh_no_tree_spawn 1 --map-by node --oversubscribe -x OMP_NUM_THREADS /cluster/projet-hpc/bin/matrice_hybride 1024
+[hybride] niveau de thread demandé FUNNELED, fourni FUNNELED
+  rang 2/4 sur node2 : 256 lignes, 1 thread(s)
+  rang 3/4 sur master : 256 lignes, 1 thread(s)
+  rang 0/4 sur master : 256 lignes, 1 thread(s)
+  rang 1/4 sur node1 : 256 lignes, 1 thread(s)
+[hybride] N=1024 np=4 threads=1  temps=3.617056 s  erreur_max=0.000e+00  -> OK
+RESULT partie=B version=hybride N=1024 np=4 threads=1 temps=3.617055764 correct=1

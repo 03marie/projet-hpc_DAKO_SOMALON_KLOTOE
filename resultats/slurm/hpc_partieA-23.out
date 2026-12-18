@@ -1,0 +1,33 @@
+Job 23 sur master,node[1-2] — lun. 14 déc. 2026 22:10:58 UTC
+Tâches : 3
+
+=== Partie A — mode slurm, 3 slot(s), 5 répétitions ===
+  i N=100 : séquentiel
+  i N=100 : ps_master_worker, 1 worker(s) (np=2, surcharge=non)
+  i N=100 : ps_scatterv_reduce, 1 worker(s) (np=2, surcharge=non)
+  i N=100 : ps_master_worker, 2 worker(s) (np=3, surcharge=non)
+  i N=100 : ps_scatterv_reduce, 2 worker(s) (np=3, surcharge=non)
+  i N=100 : ps_master_worker, 4 worker(s) (np=5, surcharge=oui)
+  i N=100 : ps_scatterv_reduce, 4 worker(s) (np=5, surcharge=oui)
+  i N=10000 : séquentiel
+  i N=10000 : ps_master_worker, 1 worker(s) (np=2, surcharge=non)
+  i N=10000 : ps_scatterv_reduce, 1 worker(s) (np=2, surcharge=non)
+  i N=10000 : ps_master_worker, 2 worker(s) (np=3, surcharge=non)
+  i N=10000 : ps_scatterv_reduce, 2 worker(s) (np=3, surcharge=non)
+  i N=10000 : ps_master_worker, 4 worker(s) (np=5, surcharge=oui)
+  i N=10000 : ps_scatterv_reduce, 4 worker(s) (np=5, surcharge=oui)
+  i N=100000 : séquentiel
+  i N=100000 : ps_master_worker, 1 worker(s) (np=2, surcharge=non)
+  i N=100000 : ps_scatterv_reduce, 1 worker(s) (np=2, surcharge=non)
+  i N=100000 : ps_master_worker, 2 worker(s) (np=3, surcharge=non)
+  i N=100000 : ps_scatterv_reduce, 2 worker(s) (np=3, surcharge=non)
+  i N=100000 : ps_master_worker, 4 worker(s) (np=5, surcharge=oui)
+  i N=100000 : ps_scatterv_reduce, 4 worker(s) (np=5, surcharge=oui)
+  i N=1000000 : séquentiel
+  i N=1000000 : ps_master_worker, 1 worker(s) (np=2, surcharge=non)
+  i N=1000000 : ps_scatterv_reduce, 1 worker(s) (np=2, surcharge=non)
+  i N=1000000 : ps_master_worker, 2 worker(s) (np=3, surcharge=non)
+  i N=1000000 : ps_scatterv_reduce, 2 worker(s) (np=3, surcharge=non)
+  i N=1000000 : ps_master_worker, 4 worker(s) (np=5, surcharge=oui)
+  i N=1000000 : ps_scatterv_reduce, 4 worker(s) (np=5, surcharge=oui)
+  ✔ Partie A terminée -> /cluster/projet-hpc/resultats/brut/partieA.csv

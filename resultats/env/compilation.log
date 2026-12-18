@@ -1,0 +1,12 @@
+mkdir -p bin
+cc -O2 -Wall -Wextra -std=gnu11 -fopenmp src/partieA/ps_seq.c -o bin/ps_seq -lm
+cc -O2 -Wall -Wextra -std=gnu11 -fopenmp src/partieB/matrice_seq.c -o bin/matrice_seq -lm
+cc -O2 -Wall -Wextra -std=gnu11 -fopenmp src/partieB/matrice_omp.c -o bin/matrice_omp -lm
+cc -O2 -Wall -Wextra -std=gnu11 -fopenmp src/partieC/c1_carres.c -o bin/c1_carres -lm
+cc -O2 -Wall -Wextra -std=gnu11 -fopenmp src/partieC/c2_somme.c -o bin/c2_somme -lm
+mpicc -O2 -Wall -Wextra -std=gnu11 -fopenmp src/partieA/ps_master_worker.c -o bin/ps_master_worker -lm
+mpicc -O2 -Wall -Wextra -std=gnu11 -fopenmp src/partieA/ps_scatterv_reduce.c -o bin/ps_scatterv_reduce -lm
+mpicc -O2 -Wall -Wextra -std=gnu11 -fopenmp src/partieB/matrice_mpi.c -o bin/matrice_mpi -lm
+mpicc -O2 -Wall -Wextra -std=gnu11 -fopenmp src/partieB/matrice_hybride.c -o bin/matrice_hybride -lm
+mpicc -O2 -Wall -Wextra -std=gnu11 -fopenmp src/hello_mpi.c -o bin/hello_mpi
+Compilation terminée (-O2) -> bin/

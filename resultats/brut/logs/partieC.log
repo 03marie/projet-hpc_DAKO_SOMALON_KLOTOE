@@ -1,0 +1,1170 @@
+### 2026-12-14 22:26:09 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=static N=1000000 np=1 threads=1 temps=0.002234884 correct=1
+### 2026-12-14 22:26:09 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=static N=1000000 np=1 threads=1 temps=0.002284840 correct=1
+### 2026-12-14 22:26:09 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=static N=1000000 np=1 threads=1 temps=0.002523360 correct=1
+### 2026-12-14 22:26:09 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=static N=1000000 np=1 threads=1 temps=0.003331278 correct=1
+### 2026-12-14 22:26:09 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=static N=1000000 np=1 threads=1 temps=0.003416541 correct=1
+### 2026-12-14 22:26:10 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=static N=1000000 np=1 threads=1 temps=0.002515914 correct=1
+### 2026-12-14 22:26:10 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=1 temps=0.262538989 correct=1
+### 2026-12-14 22:26:11 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=1 temps=0.078113614 correct=1
+### 2026-12-14 22:26:11 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=1 temps=0.071722074 correct=1
+### 2026-12-14 22:26:11 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=1 temps=0.088928166 correct=1
+### 2026-12-14 22:26:11 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=1 temps=0.076658645 correct=1
+### 2026-12-14 22:26:12 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=1 temps=0.073225749 correct=1
+### 2026-12-14 22:26:12 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=1 temps=0.003955560 correct=1
+### 2026-12-14 22:26:12 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=1 temps=0.003911084 correct=1
+### 2026-12-14 22:26:12 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=1 temps=0.003422317 correct=1
+### 2026-12-14 22:26:13 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=1 temps=0.002487853 correct=1
+### 2026-12-14 22:26:13 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=1 temps=0.003123213 correct=1
+### 2026-12-14 22:26:13 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=1 temps=0.003617055 correct=1
+### 2026-12-14 22:26:13 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=static N=1000000 np=1 threads=2 temps=0.004105092 correct=1
+### 2026-12-14 22:26:13 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=static N=1000000 np=1 threads=2 temps=0.004090891 correct=1
+### 2026-12-14 22:26:14 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=static N=1000000 np=1 threads=2 temps=0.003347854 correct=1
+### 2026-12-14 22:26:14 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=static N=1000000 np=1 threads=2 temps=0.003477492 correct=1
+### 2026-12-14 22:26:14 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=static N=1000000 np=1 threads=2 temps=0.003465636 correct=1
+### 2026-12-14 22:26:14 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=static N=1000000 np=1 threads=2 temps=0.003175193 correct=1
+### 2026-12-14 22:26:14 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=2 temps=0.069941666 correct=1
+### 2026-12-14 22:26:15 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=2 temps=0.069484107 correct=1
+### 2026-12-14 22:26:15 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=2 temps=0.065081347 correct=1
+### 2026-12-14 22:26:15 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=2 temps=0.080700317 correct=1
+### 2026-12-14 22:26:15 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=2 temps=0.077560437 correct=1
+### 2026-12-14 22:26:16 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=2 temps=0.083966173 correct=1
+### 2026-12-14 22:26:16 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=2 temps=0.004878404 correct=1
+### 2026-12-14 22:26:16 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=2 temps=0.003076597 correct=1
+### 2026-12-14 22:26:16 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=2 temps=0.002602156 correct=1
+### 2026-12-14 22:26:17 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=2 temps=0.002521108 correct=1
+### 2026-12-14 22:26:17 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=2 temps=0.003540842 correct=1
+### 2026-12-14 22:26:17 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=2 temps=0.003282683 correct=1
+### 2026-12-14 22:26:17 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=static N=1000000 np=1 threads=4 temps=0.004563129 correct=1
+### 2026-12-14 22:26:17 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=static N=1000000 np=1 threads=4 temps=0.003693032 correct=1
+### 2026-12-14 22:26:18 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=static N=1000000 np=1 threads=4 temps=0.002584715 correct=1
+### 2026-12-14 22:26:18 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=static N=1000000 np=1 threads=4 temps=0.002838906 correct=1
+### 2026-12-14 22:26:18 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=static N=1000000 np=1 threads=4 temps=0.003150759 correct=1
+### 2026-12-14 22:26:18 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=static N=1000000 np=1 threads=4 temps=0.003467780 correct=1
+### 2026-12-14 22:26:18 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=4 temps=0.068749801 correct=1
+### 2026-12-14 22:26:19 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=4 temps=0.066907290 correct=1
+### 2026-12-14 22:26:19 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=4 temps=0.071450403 correct=1
+### 2026-12-14 22:26:19 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=4 temps=0.078840602 correct=1
+### 2026-12-14 22:26:20 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=4 temps=0.074421066 correct=1
+### 2026-12-14 22:26:20 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=4 temps=0.070721215 correct=1
+### 2026-12-14 22:26:20 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=4 temps=0.004320183 correct=1
+### 2026-12-14 22:26:20 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=4 temps=0.004088347 correct=1
+### 2026-12-14 22:26:20 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=4 temps=0.003660891 correct=1
+### 2026-12-14 22:26:21 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=4 temps=0.003561784 correct=1
+### 2026-12-14 22:26:21 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=4 temps=0.003959129 correct=1
+### 2026-12-14 22:26:21 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=4 temps=0.003755078 correct=1
+### 2026-12-14 22:26:21 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=static N=1000000 np=1 threads=8 temps=0.003678707 correct=1
+### 2026-12-14 22:26:21 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=static N=1000000 np=1 threads=8 temps=0.002574939 correct=1
+### 2026-12-14 22:26:22 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=static N=1000000 np=1 threads=8 temps=0.003081874 correct=1
+### 2026-12-14 22:26:22 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=static N=1000000 np=1 threads=8 temps=0.003102631 correct=1
+### 2026-12-14 22:26:22 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=static N=1000000 np=1 threads=8 temps=0.002690851 correct=1
+### 2026-12-14 22:26:22 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 static
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=static N=1000000 np=1 threads=8 temps=0.003551624 correct=1
+### 2026-12-14 22:26:22 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=8 temps=0.068501751 correct=1
+### 2026-12-14 22:26:23 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=8 temps=0.065282636 correct=1
+### 2026-12-14 22:26:23 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=8 temps=0.066549845 correct=1
+### 2026-12-14 22:26:23 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=8 temps=0.073606578 correct=1
+### 2026-12-14 22:26:23 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=8 temps=0.077960282 correct=1
+### 2026-12-14 22:26:24 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1 N=1000000 np=1 threads=8 temps=0.074467236 correct=1
+### 2026-12-14 22:26:24 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=8 temps=0.003924954 correct=1
+### 2026-12-14 22:26:24 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=8 temps=0.007183567 correct=1
+### 2026-12-14 22:26:24 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=8 temps=0.004215902 correct=1
+### 2026-12-14 22:26:24 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=8 temps=0.003575065 correct=1
+### 2026-12-14 22:26:25 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=8 temps=0.003499192 correct=1
+### 2026-12-14 22:26:25 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 1000000 dynamic 1000
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1000 N=1000000 np=1 threads=8 temps=0.002735500 correct=1
+### 2026-12-14 22:26:25 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 seq
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=seq N=1000000 np=1 threads=1 temps=0.002873223 correct=1
+### 2026-12-14 22:26:25 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 seq
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=seq N=1000000 np=1 threads=1 temps=0.003908999 correct=1
+### 2026-12-14 22:26:25 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 seq
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=seq N=1000000 np=1 threads=1 temps=0.003870831 correct=1
+### 2026-12-14 22:26:26 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 seq
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=seq N=1000000 np=1 threads=1 temps=0.003117450 correct=1
+### 2026-12-14 22:26:26 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 seq
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=seq N=1000000 np=1 threads=1 temps=0.005021635 correct=1
+### 2026-12-14 22:26:26 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 1000000 seq
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=seq N=1000000 np=1 threads=1 temps=0.002916372 correct=1
+### 2026-12-14 22:26:26 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=static N=10000000 np=1 threads=1 temps=0.026084885 correct=1
+### 2026-12-14 22:26:27 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=static N=10000000 np=1 threads=1 temps=0.031884242 correct=1
+### 2026-12-14 22:26:29 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=static N=10000000 np=1 threads=1 temps=0.030812871 correct=1
+### 2026-12-14 22:26:30 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=static N=10000000 np=1 threads=1 temps=0.035841338 correct=1
+### 2026-12-14 22:26:31 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=static N=10000000 np=1 threads=1 temps=0.023829247 correct=1
+### 2026-12-14 22:26:33 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=static N=10000000 np=1 threads=1 temps=0.023790414 correct=1
+### 2026-12-14 22:26:34 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=1 temps=0.716328866 correct=1
+### 2026-12-14 22:26:36 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=1 temps=0.744646322 correct=1
+### 2026-12-14 22:26:38 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=1 temps=0.718012998 correct=1
+### 2026-12-14 22:26:40 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=1 temps=0.802429663 correct=1
+### 2026-12-14 22:26:43 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=1 temps=0.729595243 correct=1
+### 2026-12-14 22:26:45 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=1 temps=0.720822460 correct=1
+### 2026-12-14 22:26:47 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=1 temps=0.026461482 correct=1
+### 2026-12-14 22:26:48 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=1 temps=0.027940936 correct=1
+### 2026-12-14 22:26:50 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=1 temps=0.033655326 correct=1
+### 2026-12-14 22:26:51 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=1 temps=0.023500944 correct=1
+### 2026-12-14 22:26:52 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=1 temps=0.025600238 correct=1
+### 2026-12-14 22:26:54 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=1 temps=0.021036593 correct=1
+### 2026-12-14 22:26:55 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=static N=10000000 np=1 threads=2 temps=0.023948583 correct=1
+### 2026-12-14 22:26:56 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=static N=10000000 np=1 threads=2 temps=0.021462863 correct=1
+### 2026-12-14 22:26:58 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=static N=10000000 np=1 threads=2 temps=0.023181060 correct=1
+### 2026-12-14 22:26:59 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=static N=10000000 np=1 threads=2 temps=0.027128186 correct=1
+### 2026-12-14 22:27:00 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=static N=10000000 np=1 threads=2 temps=0.021914301 correct=1
+### 2026-12-14 22:27:02 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=static N=10000000 np=1 threads=2 temps=0.022832567 correct=1
+### 2026-12-14 22:27:03 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=2 temps=0.755991217 correct=1
+### 2026-12-14 22:27:05 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=2 temps=0.774955056 correct=1
+### 2026-12-14 22:27:07 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=2 temps=0.718155741 correct=1
+### 2026-12-14 22:27:09 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=2 temps=0.781919759 correct=1
+### 2026-12-14 22:27:12 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=2 temps=0.784952694 correct=1
+### 2026-12-14 22:27:14 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=2 temps=0.719614809 correct=1
+### 2026-12-14 22:27:16 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=2 temps=0.029913579 correct=1
+### 2026-12-14 22:27:17 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=2 temps=0.032674147 correct=1
+### 2026-12-14 22:27:18 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=2 temps=0.024940151 correct=1
+### 2026-12-14 22:27:20 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=2 temps=0.021655877 correct=1
+### 2026-12-14 22:27:21 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=2 temps=0.029568497 correct=1
+### 2026-12-14 22:27:22 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 2 thread(s) actif(s) (OMP_NUM_THREADS=2)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=2 temps=0.029784261 correct=1
+### 2026-12-14 22:27:24 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=static N=10000000 np=1 threads=4 temps=0.023733017 correct=1
+### 2026-12-14 22:27:25 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=static N=10000000 np=1 threads=4 temps=0.025414497 correct=1
+### 2026-12-14 22:27:26 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=static N=10000000 np=1 threads=4 temps=0.028318930 correct=1
+### 2026-12-14 22:27:28 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=static N=10000000 np=1 threads=4 temps=0.026519411 correct=1
+### 2026-12-14 22:27:29 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=static N=10000000 np=1 threads=4 temps=0.030330433 correct=1
+### 2026-12-14 22:27:30 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=static N=10000000 np=1 threads=4 temps=0.027545756 correct=1
+### 2026-12-14 22:27:32 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=4 temps=0.717440228 correct=1
+### 2026-12-14 22:27:34 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=4 temps=0.715771910 correct=1
+### 2026-12-14 22:27:36 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=4 temps=0.763249815 correct=1
+### 2026-12-14 22:27:38 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=4 temps=0.709942212 correct=1
+### 2026-12-14 22:27:40 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=4 temps=0.777666075 correct=1
+### 2026-12-14 22:27:42 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=4 temps=0.716194918 correct=1
+### 2026-12-14 22:27:44 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=4 temps=0.022959474 correct=1
+### 2026-12-14 22:27:46 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=4 temps=0.021443375 correct=1
+### 2026-12-14 22:27:47 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=4 temps=0.023099481 correct=1
+### 2026-12-14 22:27:48 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=4 temps=0.031566508 correct=1
+### 2026-12-14 22:27:50 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=4 temps=0.028614159 correct=1
+### 2026-12-14 22:27:51 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 4 thread(s) actif(s) (OMP_NUM_THREADS=4)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=4 temps=0.031155655 correct=1
+### 2026-12-14 22:27:52 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=static N=10000000 np=1 threads=8 temps=0.023683508 correct=1
+### 2026-12-14 22:27:54 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=static N=10000000 np=1 threads=8 temps=0.031602274 correct=1
+### 2026-12-14 22:27:55 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=static N=10000000 np=1 threads=8 temps=0.037597359 correct=1
+### 2026-12-14 22:27:57 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=static N=10000000 np=1 threads=8 temps=0.036103880 correct=1
+### 2026-12-14 22:27:58 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=static N=10000000 np=1 threads=8 temps=0.032485855 correct=1
+### 2026-12-14 22:27:59 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 static
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=static N=10000000 np=1 threads=8 temps=0.024344643 correct=1
+### 2026-12-14 22:28:01 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=8 temps=0.744349360 correct=1
+### 2026-12-14 22:28:03 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=8 temps=0.721044749 correct=1
+### 2026-12-14 22:28:05 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=8 temps=0.807782860 correct=1
+### 2026-12-14 22:28:07 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=8 temps=0.732700478 correct=1
+### 2026-12-14 22:28:09 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=8 temps=0.783336169 correct=1
+### 2026-12-14 22:28:11 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1 N=10000000 np=1 threads=8 temps=0.810253462 correct=1
+### 2026-12-14 22:28:14 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=8 temps=0.025928815 correct=1
+### 2026-12-14 22:28:15 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=8 temps=0.021900390 correct=1
+### 2026-12-14 22:28:16 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=8 temps=0.032816814 correct=1
+### 2026-12-14 22:28:18 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=8 temps=0.027173105 correct=1
+### 2026-12-14 22:28:19 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=8 temps=0.026063293 correct=1
+### 2026-12-14 22:28:20 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c1_carres 10000000 dynamic 1000
+[c1] région parallèle : 8 thread(s) actif(s) (OMP_NUM_THREADS=8)
+RESULT partie=C1 version=dynamic_c1000 N=10000000 np=1 threads=8 temps=0.031765643 correct=1
+### 2026-12-14 22:28:22 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 seq
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=seq N=10000000 np=1 threads=1 temps=0.046346806 correct=1
+### 2026-12-14 22:28:23 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 seq
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=seq N=10000000 np=1 threads=1 temps=0.040448085 correct=1
+### 2026-12-14 22:28:24 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 seq
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=seq N=10000000 np=1 threads=1 temps=0.026320428 correct=1
+### 2026-12-14 22:28:26 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 seq
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=seq N=10000000 np=1 threads=1 temps=0.043417453 correct=1
+### 2026-12-14 22:28:27 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 seq
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=seq N=10000000 np=1 threads=1 temps=0.034692539 correct=1
+### 2026-12-14 22:28:29 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c1_carres 10000000 seq
+[c1] région parallèle : 1 thread(s) actif(s) (OMP_NUM_THREADS=1)
+RESULT partie=C1 version=seq N=10000000 np=1 threads=1 temps=0.036431009 correct=1
+### 2026-12-14 22:28:30 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 seq
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=seq N=10000 np=1 threads=1 temps=0.000046711 correct=1
+### 2026-12-14 22:28:30 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 seq
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=seq N=10000 np=1 threads=1 temps=0.000046875 correct=1
+### 2026-12-14 22:28:30 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 seq
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=seq N=10000 np=1 threads=1 temps=0.000043568 correct=1
+### 2026-12-14 22:28:30 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 seq
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=seq N=10000 np=1 threads=1 temps=0.000026572 correct=1
+### 2026-12-14 22:28:30 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 seq
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=seq N=10000 np=1 threads=1 temps=0.000050488 correct=1
+### 2026-12-14 22:28:30 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 seq
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=seq N=10000 np=1 threads=1 temps=0.000045506 correct=1
+### 2026-12-14 22:28:30 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=1 temps=0.001257308 correct=1
+### 2026-12-14 22:28:30 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=1 temps=0.001176223 correct=1
+### 2026-12-14 22:28:31 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=1 temps=0.001188855 correct=1
+### 2026-12-14 22:28:31 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=1 temps=0.001030472 correct=1
+### 2026-12-14 22:28:31 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=1 temps=0.001085796 correct=1
+### 2026-12-14 22:28:31 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=1 temps=0.001072190 correct=1
+### 2026-12-14 22:28:31 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=1 temps=0.000347197 correct=1
+### 2026-12-14 22:28:31 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=1 temps=0.000281152 correct=1
+### 2026-12-14 22:28:31 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=1 temps=0.000346006 correct=1
+### 2026-12-14 22:28:31 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=1 temps=0.001127835 correct=1
+### 2026-12-14 22:28:31 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=1 temps=0.000330391 correct=1
+### 2026-12-14 22:28:31 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=1 temps=0.000298221 correct=1
+### 2026-12-14 22:28:31 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=1 temps=0.000066981 correct=1
+### 2026-12-14 22:28:31 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=1 temps=0.000053953 correct=1
+### 2026-12-14 22:28:31 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=1 temps=0.000049939 correct=1
+### 2026-12-14 22:28:32 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=1 temps=0.000061768 correct=1
+### 2026-12-14 22:28:32 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=1 temps=0.000056883 correct=1
+### 2026-12-14 22:28:32 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=1  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=1 temps=0.000040075 correct=1
+### 2026-12-14 22:28:32 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=2 temps=0.001325768 correct=1
+### 2026-12-14 22:28:32 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=2 temps=0.001213159 correct=1
+### 2026-12-14 22:28:32 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=2 temps=0.001308302 correct=1
+### 2026-12-14 22:28:32 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=2 temps=0.001812039 correct=1
+### 2026-12-14 22:28:32 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=2 temps=0.002525832 correct=1
+### 2026-12-14 22:28:32 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=2 temps=0.001272879 correct=1
+### 2026-12-14 22:28:32 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=2 temps=0.000596418 correct=1
+### 2026-12-14 22:28:32 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=2 temps=0.000623228 correct=1
+### 2026-12-14 22:28:32 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=2 temps=0.000395672 correct=1
+### 2026-12-14 22:28:32 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=2 temps=0.000397176 correct=1
+### 2026-12-14 22:28:32 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=2 temps=0.000351665 correct=1
+### 2026-12-14 22:28:32 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=2 temps=0.000397660 correct=1
+### 2026-12-14 22:28:33 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=2 temps=0.000152598 correct=1
+### 2026-12-14 22:28:33 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=2 temps=0.000155047 correct=1
+### 2026-12-14 22:28:33 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=2 temps=0.000152099 correct=1
+### 2026-12-14 22:28:33 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=2 temps=0.000124997 correct=1
+### 2026-12-14 22:28:33 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=2 temps=0.000171058 correct=1
+### 2026-12-14 22:28:33 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=2  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=2 temps=0.000131511 correct=1
+### 2026-12-14 22:28:33 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=4 temps=0.001882624 correct=1
+### 2026-12-14 22:28:33 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=4 temps=0.001327750 correct=1
+### 2026-12-14 22:28:33 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=4 temps=0.001299881 correct=1
+### 2026-12-14 22:28:33 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=4 temps=0.001302017 correct=1
+### 2026-12-14 22:28:33 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=4 temps=0.001324773 correct=1
+### 2026-12-14 22:28:33 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=4 temps=0.001939429 correct=1
+### 2026-12-14 22:28:33 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=4 temps=0.000433808 correct=1
+### 2026-12-14 22:28:33 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=4 temps=0.000492985 correct=1
+### 2026-12-14 22:28:33 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=4 temps=0.000552310 correct=1
+### 2026-12-14 22:28:33 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=4 temps=0.000511153 correct=1
+### 2026-12-14 22:28:33 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=4 temps=0.000470168 correct=1
+### 2026-12-14 22:28:34 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=4 temps=0.000544787 correct=1
+### 2026-12-14 22:28:34 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=4 temps=0.000235220 correct=1
+### 2026-12-14 22:28:34 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=4 temps=0.000272177 correct=1
+### 2026-12-14 22:28:34 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=4 temps=0.000273056 correct=1
+### 2026-12-14 22:28:34 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=4 temps=0.000260027 correct=1
+### 2026-12-14 22:28:34 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=4 temps=0.000233172 correct=1
+### 2026-12-14 22:28:34 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=4  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=4 temps=0.000292087 correct=1
+### 2026-12-14 22:28:34 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=8 temps=0.001836781 correct=1
+### 2026-12-14 22:28:34 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=8 temps=0.001892297 correct=1
+### 2026-12-14 22:28:34 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=8 temps=0.001588813 correct=1
+### 2026-12-14 22:28:34 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=8 temps=0.002074694 correct=1
+### 2026-12-14 22:28:34 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=8 temps=0.001638953 correct=1
+### 2026-12-14 22:28:34 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 critical
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=critical N=10000 np=1 threads=8 temps=0.002852185 correct=1
+### 2026-12-14 22:28:34 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=8 temps=0.000774270 correct=1
+### 2026-12-14 22:28:34 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=8 temps=0.000750348 correct=1
+### 2026-12-14 22:28:35 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=8 temps=0.001374430 correct=1
+### 2026-12-14 22:28:35 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=8 temps=0.000867834 correct=1
+### 2026-12-14 22:28:35 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=8 temps=0.000970773 correct=1
+### 2026-12-14 22:28:35 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 atomic
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=atomic N=10000 np=1 threads=8 temps=0.000770514 correct=1
+### 2026-12-14 22:28:35 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=8 temps=0.000584867 correct=1
+### 2026-12-14 22:28:35 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=8 temps=0.000439005 correct=1
+### 2026-12-14 22:28:35 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=8 temps=0.000571644 correct=1
+### 2026-12-14 22:28:35 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=8 temps=0.001198824 correct=1
+### 2026-12-14 22:28:35 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=8 temps=0.000610311 correct=1
+### 2026-12-14 22:28:35 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 10000 reduction
+[c2] N=10000  threads=8  somme attendue=32898093
+RESULT partie=C2 version=reduction N=10000 np=1 threads=8 temps=0.000510862 correct=1
+### 2026-12-14 22:28:35 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 seq
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=seq N=100000 np=1 threads=1 temps=0.001191993 correct=1
+### 2026-12-14 22:28:35 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 seq
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=seq N=100000 np=1 threads=1 temps=0.000444391 correct=1
+### 2026-12-14 22:28:35 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 seq
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=seq N=100000 np=1 threads=1 temps=0.000474070 correct=1
+### 2026-12-14 22:28:35 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 seq
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=seq N=100000 np=1 threads=1 temps=0.000261532 correct=1
+### 2026-12-14 22:28:36 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 seq
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=seq N=100000 np=1 threads=1 temps=0.000429553 correct=1
+### 2026-12-14 22:28:36 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 seq
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=seq N=100000 np=1 threads=1 temps=0.000445861 correct=1
+### 2026-12-14 22:28:36 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=1 temps=0.010476655 correct=1
+### 2026-12-14 22:28:36 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=1 temps=0.014387936 correct=1
+### 2026-12-14 22:28:36 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=1 temps=0.010123747 correct=1
+### 2026-12-14 22:28:36 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=1 temps=0.009739318 correct=1
+### 2026-12-14 22:28:36 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=1 temps=0.010686217 correct=1
+### 2026-12-14 22:28:36 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=1 temps=0.011171649 correct=1
+### 2026-12-14 22:28:36 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=1 temps=0.003025259 correct=1
+### 2026-12-14 22:28:36 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=1 temps=0.002360834 correct=1
+### 2026-12-14 22:28:36 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=1 temps=0.003051064 correct=1
+### 2026-12-14 22:28:36 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=1 temps=0.002826206 correct=1
+### 2026-12-14 22:28:36 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=1 temps=0.002983155 correct=1
+### 2026-12-14 22:28:37 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=1 temps=0.003854752 correct=1
+### 2026-12-14 22:28:37 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=1 temps=0.000483574 correct=1
+### 2026-12-14 22:28:37 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=1 temps=0.000403917 correct=1
+### 2026-12-14 22:28:37 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=1 temps=0.000300678 correct=1
+### 2026-12-14 22:28:37 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=1 temps=0.000272196 correct=1
+### 2026-12-14 22:28:37 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=1 temps=0.000351984 correct=1
+### 2026-12-14 22:28:37 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=1  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=1 temps=0.000291166 correct=1
+### 2026-12-14 22:28:37 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=2 temps=0.010825661 correct=1
+### 2026-12-14 22:28:37 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=2 temps=0.028534245 correct=1
+### 2026-12-14 22:28:37 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=2 temps=0.012945816 correct=1
+### 2026-12-14 22:28:37 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=2 temps=0.015857656 correct=1
+### 2026-12-14 22:28:37 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=2 temps=0.011756718 correct=1
+### 2026-12-14 22:28:38 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=2 temps=0.011213177 correct=1
+### 2026-12-14 22:28:38 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=2 temps=0.002875233 correct=1
+### 2026-12-14 22:28:38 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=2 temps=0.002691418 correct=1
+### 2026-12-14 22:28:38 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=2 temps=0.002824208 correct=1
+### 2026-12-14 22:28:38 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=2 temps=0.002804267 correct=1
+### 2026-12-14 22:28:38 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=2 temps=0.003976116 correct=1
+### 2026-12-14 22:28:38 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=2 temps=0.003232507 correct=1
+### 2026-12-14 22:28:38 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=2 temps=0.000403774 correct=1
+### 2026-12-14 22:28:38 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=2 temps=0.000598063 correct=1
+### 2026-12-14 22:28:38 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=2 temps=0.000516641 correct=1
+### 2026-12-14 22:28:38 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=2 temps=0.000507421 correct=1
+### 2026-12-14 22:28:38 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=2 temps=0.000497350 correct=1
+### 2026-12-14 22:28:39 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=2  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=2 temps=0.000506876 correct=1
+### 2026-12-14 22:28:39 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=4 temps=0.011467158 correct=1
+### 2026-12-14 22:28:39 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=4 temps=0.009685293 correct=1
+### 2026-12-14 22:28:39 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=4 temps=0.011671595 correct=1
+### 2026-12-14 22:28:39 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=4 temps=0.011299474 correct=1
+### 2026-12-14 22:28:39 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=4 temps=0.014478999 correct=1
+### 2026-12-14 22:28:39 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=4 temps=0.011410119 correct=1
+### 2026-12-14 22:28:39 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=4 temps=0.002941247 correct=1
+### 2026-12-14 22:28:39 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=4 temps=0.002660375 correct=1
+### 2026-12-14 22:28:39 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=4 temps=0.003552875 correct=1
+### 2026-12-14 22:28:39 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=4 temps=0.002949732 correct=1
+### 2026-12-14 22:28:39 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=4 temps=0.003373928 correct=1
+### 2026-12-14 22:28:39 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=4 temps=0.002859476 correct=1
+### 2026-12-14 22:28:40 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=4 temps=0.000750249 correct=1
+### 2026-12-14 22:28:40 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=4 temps=0.000822345 correct=1
+### 2026-12-14 22:28:40 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=4 temps=0.000771145 correct=1
+### 2026-12-14 22:28:40 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=4 temps=0.000563369 correct=1
+### 2026-12-14 22:28:40 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=4 temps=0.000532290 correct=1
+### 2026-12-14 22:28:40 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=4  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=4 temps=0.000574308 correct=1
+### 2026-12-14 22:28:40 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=8 temps=0.010614670 correct=1
+### 2026-12-14 22:28:40 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=8 temps=0.011756657 correct=1
+### 2026-12-14 22:28:40 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=8 temps=0.011374274 correct=1
+### 2026-12-14 22:28:40 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=8 temps=0.011719019 correct=1
+### 2026-12-14 22:28:40 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=8 temps=0.012763651 correct=1
+### 2026-12-14 22:28:40 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 critical
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=critical N=100000 np=1 threads=8 temps=0.015123750 correct=1
+### 2026-12-14 22:28:40 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=8 temps=0.003139517 correct=1
+### 2026-12-14 22:28:41 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=8 temps=0.003131247 correct=1
+### 2026-12-14 22:28:41 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=8 temps=0.003054249 correct=1
+### 2026-12-14 22:28:41 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=8 temps=0.003361857 correct=1
+### 2026-12-14 22:28:41 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=8 temps=0.003557373 correct=1
+### 2026-12-14 22:28:41 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 atomic
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=atomic N=100000 np=1 threads=8 temps=0.004075190 correct=1
+### 2026-12-14 22:28:41 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=8 temps=0.001067730 correct=1
+### 2026-12-14 22:28:41 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=8 temps=0.000744749 correct=1
+### 2026-12-14 22:28:41 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=8 temps=0.000841031 correct=1
+### 2026-12-14 22:28:41 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=8 temps=0.000910073 correct=1
+### 2026-12-14 22:28:41 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=8 temps=0.001572316 correct=1
+### 2026-12-14 22:28:41 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 100000 reduction
+[c2] N=100000  threads=8  somme attendue=334003689
+RESULT partie=C2 version=reduction N=100000 np=1 threads=8 temps=0.001190263 correct=1
+### 2026-12-14 22:28:41 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 seq
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=seq N=1000000 np=1 threads=1 temps=0.005134461 correct=1
+### 2026-12-14 22:28:42 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 seq
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=seq N=1000000 np=1 threads=1 temps=0.002683145 correct=1
+### 2026-12-14 22:28:42 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 seq
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=seq N=1000000 np=1 threads=1 temps=0.004148757 correct=1
+### 2026-12-14 22:28:42 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 seq
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=seq N=1000000 np=1 threads=1 temps=0.004764197 correct=1
+### 2026-12-14 22:28:42 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 seq
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=seq N=1000000 np=1 threads=1 temps=0.004174541 correct=1
+### 2026-12-14 22:28:42 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 seq
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=seq N=1000000 np=1 threads=1 temps=0.004732214 correct=1
+### 2026-12-14 22:28:43 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=1 temps=0.102047849 correct=1
+### 2026-12-14 22:28:43 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=1 temps=0.097516810 correct=1
+### 2026-12-14 22:28:43 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=1 temps=0.106003736 correct=1
+### 2026-12-14 22:28:43 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=1 temps=0.109033302 correct=1
+### 2026-12-14 22:28:44 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=1 temps=0.094791670 correct=1
+### 2026-12-14 22:28:44 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=1 temps=0.106315984 correct=1
+### 2026-12-14 22:28:44 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=1 temps=0.025724694 correct=1
+### 2026-12-14 22:28:45 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=1 temps=0.027501744 correct=1
+### 2026-12-14 22:28:45 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=1 temps=0.028606676 correct=1
+### 2026-12-14 22:28:45 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=1 temps=0.030068740 correct=1
+### 2026-12-14 22:28:45 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=1 temps=0.029437172 correct=1
+### 2026-12-14 22:28:46 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=1 temps=0.029191077 correct=1
+### 2026-12-14 22:28:46 CHAUFFE 1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=1 temps=0.002581261 correct=1
+### 2026-12-14 22:28:46 rep=1 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=1 temps=0.003167312 correct=1
+### 2026-12-14 22:28:46 rep=2 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=1 temps=0.003203342 correct=1
+### 2026-12-14 22:28:46 rep=3 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=1 temps=0.004072331 correct=1
+### 2026-12-14 22:28:46 rep=4 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=1 temps=0.005806013 correct=1
+### 2026-12-14 22:28:47 rep=5 OMP_NUM_THREADS=1 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=1  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=1 temps=0.003556921 correct=1
+### 2026-12-14 22:28:47 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=2 temps=0.106070335 correct=1
+### 2026-12-14 22:28:47 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=2 temps=0.101850292 correct=1
+### 2026-12-14 22:28:47 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=2 temps=0.099205687 correct=1
+### 2026-12-14 22:28:48 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=2 temps=0.108782977 correct=1
+### 2026-12-14 22:28:48 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=2 temps=0.115240374 correct=1
+### 2026-12-14 22:28:48 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=2 temps=0.118842973 correct=1
+### 2026-12-14 22:28:49 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=2 temps=0.029460579 correct=1
+### 2026-12-14 22:28:49 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=2 temps=0.025211172 correct=1
+### 2026-12-14 22:28:49 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=2 temps=0.025906892 correct=1
+### 2026-12-14 22:28:49 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=2 temps=0.026014418 correct=1
+### 2026-12-14 22:28:50 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=2 temps=0.026191072 correct=1
+### 2026-12-14 22:28:50 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=2 temps=0.028466977 correct=1
+### 2026-12-14 22:28:50 CHAUFFE 1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=2 temps=0.004991344 correct=1
+### 2026-12-14 22:28:50 rep=1 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=2 temps=0.004066819 correct=1
+### 2026-12-14 22:28:50 rep=2 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=2 temps=0.004811370 correct=1
+### 2026-12-14 22:28:51 rep=3 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=2 temps=0.003431771 correct=1
+### 2026-12-14 22:28:51 rep=4 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=2 temps=0.004298602 correct=1
+### 2026-12-14 22:28:51 rep=5 OMP_NUM_THREADS=2 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=2  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=2 temps=0.002933672 correct=1
+### 2026-12-14 22:28:51 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=4 temps=0.116603782 correct=1
+### 2026-12-14 22:28:51 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=4 temps=0.103559580 correct=1
+### 2026-12-14 22:28:52 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=4 temps=0.115369164 correct=1
+### 2026-12-14 22:28:52 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=4 temps=0.111944925 correct=1
+### 2026-12-14 22:28:52 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=4 temps=0.108363403 correct=1
+### 2026-12-14 22:28:53 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=4 temps=0.122897128 correct=1
+### 2026-12-14 22:28:53 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=4 temps=0.029880095 correct=1
+### 2026-12-14 22:28:53 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=4 temps=0.032795572 correct=1
+### 2026-12-14 22:28:53 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=4 temps=0.025152571 correct=1
+### 2026-12-14 22:28:54 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=4 temps=0.025583407 correct=1
+### 2026-12-14 22:28:54 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=4 temps=0.026393277 correct=1
+### 2026-12-14 22:28:54 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=4 temps=0.028670627 correct=1
+### 2026-12-14 22:28:54 CHAUFFE 1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=4 temps=0.003252246 correct=1
+### 2026-12-14 22:28:55 rep=1 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=4 temps=0.004700634 correct=1
+### 2026-12-14 22:28:55 rep=2 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=4 temps=0.005175538 correct=1
+### 2026-12-14 22:28:55 rep=3 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=4 temps=0.004407607 correct=1
+### 2026-12-14 22:28:55 rep=4 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=4 temps=0.004993915 correct=1
+### 2026-12-14 22:28:55 rep=5 OMP_NUM_THREADS=4 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=4  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=4 temps=0.004206548 correct=1
+### 2026-12-14 22:28:56 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=8 temps=0.114723094 correct=1
+### 2026-12-14 22:28:56 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=8 temps=0.106466250 correct=1
+### 2026-12-14 22:28:56 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=8 temps=0.112549565 correct=1
+### 2026-12-14 22:28:57 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=8 temps=0.109658600 correct=1
+### 2026-12-14 22:28:57 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=8 temps=0.108662935 correct=1
+### 2026-12-14 22:28:57 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 critical
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=critical N=1000000 np=1 threads=8 temps=0.115725474 correct=1
+### 2026-12-14 22:28:58 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=8 temps=0.026752302 correct=1
+### 2026-12-14 22:28:58 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=8 temps=0.029996271 correct=1
+### 2026-12-14 22:28:58 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=8 temps=0.026303853 correct=1
+### 2026-12-14 22:28:58 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=8 temps=0.030415086 correct=1
+### 2026-12-14 22:28:59 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=8 temps=0.025406644 correct=1
+### 2026-12-14 22:28:59 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 atomic
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=atomic N=1000000 np=1 threads=8 temps=0.029275401 correct=1
+### 2026-12-14 22:28:59 CHAUFFE 1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=8 temps=0.004747553 correct=1
+### 2026-12-14 22:28:59 rep=1 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=8 temps=0.003313709 correct=1
+### 2026-12-14 22:29:00 rep=2 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=8 temps=0.003946151 correct=1
+### 2026-12-14 22:29:00 rep=3 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=8 temps=0.003828584 correct=1
+### 2026-12-14 22:29:00 rep=4 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=8 temps=0.003803318 correct=1
+### 2026-12-14 22:29:00 rep=5 OMP_NUM_THREADS=8 : /cluster/projet-hpc/bin/c2_somme 1000000 reduction
+[c2] N=1000000  threads=8  somme attendue=3347841565
+RESULT partie=C2 version=reduction N=1000000 np=1 threads=8 temps=0.005276558 correct=1

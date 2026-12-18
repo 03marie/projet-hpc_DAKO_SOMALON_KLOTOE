@@ -1,0 +1,50 @@
+Job 24 sur master,node[1-2] — lun. 14 déc. 2026 22:15:48 UTC
+Tâches : 3
+
+=== Partie B — mode slurm, 3 slot(s) MPI, 1 cœur(s) local(aux) ===
+  i configurations hybrides : 1x4 2x2 4x1
+  i N=128 : séquentiel
+  i N=128 : OpenMP 1 thread(s) (surcharge=non)
+  i N=128 : OpenMP 2 thread(s) (surcharge=oui)
+  i N=128 : OpenMP 4 thread(s) (surcharge=oui)
+  i N=128 : MPI 1 processus (surcharge=non)
+  i N=128 : MPI 2 processus (surcharge=non)
+  i N=128 : MPI 3 processus (surcharge=non)
+  i N=128 : MPI 4 processus (surcharge=oui)
+  i N=128 : hybride 1 processus x 4 threads (surcharge=oui)
+  i N=128 : hybride 2 processus x 2 threads (surcharge=oui)
+  i N=128 : hybride 4 processus x 1 threads (surcharge=oui)
+  i N=256 : séquentiel
+  i N=256 : OpenMP 1 thread(s) (surcharge=non)
+  i N=256 : OpenMP 2 thread(s) (surcharge=oui)
+  i N=256 : OpenMP 4 thread(s) (surcharge=oui)
+  i N=256 : MPI 1 processus (surcharge=non)
+  i N=256 : MPI 2 processus (surcharge=non)
+  i N=256 : MPI 3 processus (surcharge=non)
+  i N=256 : MPI 4 processus (surcharge=oui)
+  i N=256 : hybride 1 processus x 4 threads (surcharge=oui)
+  i N=256 : hybride 2 processus x 2 threads (surcharge=oui)
+  i N=256 : hybride 4 processus x 1 threads (surcharge=oui)
+  i N=512 : séquentiel
+  i N=512 : OpenMP 1 thread(s) (surcharge=non)
+  i N=512 : OpenMP 2 thread(s) (surcharge=oui)
+  i N=512 : OpenMP 4 thread(s) (surcharge=oui)
+  i N=512 : MPI 1 processus (surcharge=non)
+  i N=512 : MPI 2 processus (surcharge=non)
+  i N=512 : MPI 3 processus (surcharge=non)
+  i N=512 : MPI 4 processus (surcharge=oui)
+  i N=512 : hybride 1 processus x 4 threads (surcharge=oui)
+  i N=512 : hybride 2 processus x 2 threads (surcharge=oui)
+  i N=512 : hybride 4 processus x 1 threads (surcharge=oui)
+  i N=1024 : séquentiel
+  i N=1024 : OpenMP 1 thread(s) (surcharge=non)
+  i N=1024 : OpenMP 2 thread(s) (surcharge=oui)
+  i N=1024 : OpenMP 4 thread(s) (surcharge=oui)
+  i N=1024 : MPI 1 processus (surcharge=non)
+  i N=1024 : MPI 2 processus (surcharge=non)
+  i N=1024 : MPI 3 processus (surcharge=non)
+  i N=1024 : MPI 4 processus (surcharge=oui)
+  i N=1024 : hybride 1 processus x 4 threads (surcharge=oui)
+  i N=1024 : hybride 2 processus x 2 threads (surcharge=oui)
+  i N=1024 : hybride 4 processus x 1 threads (surcharge=oui)
+  ✔ Partie B terminée -> /cluster/projet-hpc/resultats/brut/partieB.csv

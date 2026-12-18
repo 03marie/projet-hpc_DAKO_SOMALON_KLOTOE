@@ -1,0 +1,98 @@
+# Environnement de test — 2026-12-14 22:40:20
+# Options de compilation : OPT=-O2
+
+## master
+Hôte        : master
+Processeur  : Intel(R) Core(TM) i7-7600U CPU @ 2.80GHz
+Cœurs       : 1 (sockets: 1, threads/cœur: 1)
+Mémoire     : 1,9Gi
+Système     : Ubuntu 24.04.5 LTS — noyau 7.0.0-38-generic
+Virtualisé  : oracle
+GCC         : gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+OpenMPI     : mpirun (Open MPI) 4.1.6
+libgomp     : /lib/x86_64-linux-gnu/libgomp.so.1
+SLURM       : slurm-wlm 23.11.4
+Paquets installés (rôle dans le cluster) :
+  openssh-server       1:9.6p1-3ubuntu13.20
+  build-essential      12.10ubuntu1
+  gcc                  4:13.2.0-7ubuntu1
+  make                 4.3-4.1build2
+  nfs-kernel-server    1:2.6.4-3ubuntu5.1
+  nfs-common           1:2.6.4-3ubuntu5.1
+  openmpi-bin          4.1.6-7ubuntu2
+  libopenmpi-dev       4.1.6-7ubuntu2
+  munge                0.5.15-4ubuntu0.1
+  libmunge-dev         0.5.15-4ubuntu0.1
+  slurm-wlm            23.11.4-1.2ubuntu5
+  slurmctld            23.11.4-1.2ubuntu5
+  slurmd               23.11.4-1.2ubuntu5
+  slurm-client         23.11.4-1.2ubuntu5
+  python3              3.12.3-0ubuntu2.1
+  python3-matplotlib   3.6.3-1ubuntu5
+Services actifs : ssh nfs-kernel-server munge slurmctld slurmd 
+
+## node1
+Hôte        : node1
+Processeur  : Intel(R) Core(TM) i7-7600U CPU @ 2.80GHz
+Cœurs       : 1 (sockets: 1, threads/cœur: 1)
+Mémoire     : 1,9Gi
+Système     : Ubuntu 24.04.5 LTS — noyau 7.0.0-38-generic
+Virtualisé  : oracle
+GCC         : gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+OpenMPI     : mpirun (Open MPI) 4.1.6
+libgomp     : /lib/x86_64-linux-gnu/libgomp.so.1
+SLURM       : slurm-wlm 23.11.4
+Paquets installés (rôle dans le cluster) :
+  openssh-server       1:9.6p1-3ubuntu13.20
+  build-essential      12.10ubuntu1
+  gcc                  4:13.2.0-7ubuntu1
+  make                 4.3-4.1build2
+  nfs-common           1:2.6.4-3ubuntu5.1
+  openmpi-bin          4.1.6-7ubuntu2
+  libopenmpi-dev       4.1.6-7ubuntu2
+  munge                0.5.15-4ubuntu0.1
+  libmunge-dev         0.5.15-4ubuntu0.1
+  slurm-wlm            23.11.4-1.2ubuntu5
+  slurmctld            23.11.4-1.2ubuntu5
+  slurmd               23.11.4-1.2ubuntu5
+  slurm-client         23.11.4-1.2ubuntu5
+  python3              3.12.3-0ubuntu2.1
+Services actifs : ssh munge slurmd 
+
+## node2
+Hôte        : node2
+Processeur  : Intel(R) Core(TM) i7-7600U CPU @ 2.80GHz
+Cœurs       : 1 (sockets: 1, threads/cœur: 1)
+Mémoire     : 1,9Gi
+Système     : Ubuntu 24.04.5 LTS — noyau 7.0.0-38-generic
+Virtualisé  : oracle
+GCC         : gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+OpenMPI     : mpirun (Open MPI) 4.1.6
+libgomp     : /lib/x86_64-linux-gnu/libgomp.so.1
+SLURM       : slurm-wlm 23.11.4
+Paquets installés (rôle dans le cluster) :
+  openssh-server       1:9.6p1-3ubuntu13.20
+  build-essential      12.10ubuntu1
+  gcc                  4:13.2.0-7ubuntu1
+  make                 4.3-4.1build2
+  nfs-common           1:2.6.4-3ubuntu5.1
+  openmpi-bin          4.1.6-7ubuntu2
+  libopenmpi-dev       4.1.6-7ubuntu2
+  munge                0.5.15-4ubuntu0.1
+  libmunge-dev         0.5.15-4ubuntu0.1
+  slurm-wlm            23.11.4-1.2ubuntu5
+  slurmctld            23.11.4-1.2ubuntu5
+  slurmd               23.11.4-1.2ubuntu5
+  slurm-client         23.11.4-1.2ubuntu5
+  python3              3.12.3-0ubuntu2.1
+Services actifs : ssh munge slurmd 
+
+## Réseau
+  enp0s3 192.168.1.10/24
+
+## SLURM
+Mon Dec 14 22:40:40 2026
+NODELIST   NODES PARTITION       STATE CPUS    S:C:T MEMORY TMP_DISK WEIGHT AVAIL_FE REASON              
+master         1    debug*        idle 1       1:1:1   1800        0      1   (null) none                
+node1          1    debug*        idle 1       1:1:1   1800        0      1   (null) none                
+node2          1    debug*        idle 1       1:1:1   1800        0      1   (null) none                
